@@ -1,4 +1,4 @@
-# Hamro Portfolio (private)
+# Hamro Portfolio
 
 Personal NEPSE helper for one family. Suggestions only. It never trades and never
 stores or asks for TMS, MeroShare or broker logins. **Keep this repo private** (it will hold your portfolio).
