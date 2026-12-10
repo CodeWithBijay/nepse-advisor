@@ -1,7 +1,7 @@
 # Hamro Portfolio
 
 Personal NEPSE helper for one family. Suggestions only. It never trades and never
-stores or asks for TMS, MeroShare or broker logins. **Keep this repo private** (it will hold your portfolio).
+stores or asks for TMS, MeroShare or broker logins. This repo is **public** and holds code and public market results only. Your family ledger files (data/ledger.json, data/config.json, data/paper.json) are git-ignored and must never be committed. Not financial advice.
 
 ## What is here
 - `src/data.py` loads the free price history and builds a bonus/right-adjusted price series from the exchange's own daily % change.
@@ -12,7 +12,7 @@ stores or asks for TMS, MeroShare or broker logins. **Keep this repo private** (
 - `.github/workflows/daily.yml` runs it Sun-Thu ~15:30 Nepal time.
 
 ## Setup (once)
-1. Create a **private** repo named nepse-advisor, upload these files.
+1. Put these files in a repo named nepse-advisor.
 2. Optional: add secret `GEMINI_API_KEY` (Settings > Secrets and variables > Actions). Never paste keys in chat or code.
 3. Actions tab > daily > Run workflow.
 
