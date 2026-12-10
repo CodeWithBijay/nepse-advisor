@@ -1,0 +1,39 @@
+{
+ "chosen": "ridge_rules5",
+ "dev": {
+  "ridge_rules5": {
+   "n": 162,
+   "excess": 0.57,
+   "t": 1.87,
+   "ic": 0.021,
+   "ic_t": 1.11,
+   "hit": 0.58
+  },
+  "ridge_extended": {
+   "n": 162,
+   "excess": -0.36,
+   "t": -1.57,
+   "ic": 0.038,
+   "ic_t": 1.88,
+   "hit": 0.5
+  },
+  "gbm_extended": {
+   "n": 162,
+   "excess": -0.24,
+   "t": -1.06,
+   "ic": 0.048,
+   "ic_t": 2.27,
+   "hit": 0.56
+  }
+ },
+ "holdout": {
+  "n": 89,
+  "excess": -0.37,
+  "t": -1.53,
+  "ic": 0.013,
+  "ic_t": 0.65,
+  "hit": 0.45
+ },
+ "verdict": "no reliable edge",
+ "holdout_start": "2023-01-01"
+}

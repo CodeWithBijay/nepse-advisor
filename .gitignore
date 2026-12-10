@@ -1,0 +1,8 @@
+data/*.csv.bak
+__pycache__/
+.env
+*.key
+data/ledger.json
+data/config.json
+data/*.tmp
+data/paper.json

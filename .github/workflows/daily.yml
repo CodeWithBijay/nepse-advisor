@@ -1,0 +1,30 @@
+name: daily
+on:
+  schedule:
+    - cron: "45 9 * * 0-4"   # ~15:30 Nepal time, Sunday to Thursday
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -r requirements.txt scikit-learn
+      - name: Get price history
+        run: git clone --depth 1 https://github.com/Aabishkar2/nepse-data.git /tmp/nepse-data
+      - name: Test the model on history (verdict)
+        run: python research_model.py /tmp/nepse-data/data/company-wise
+      - name: Daily scores
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python run_daily.py /tmp/nepse-data/data/company-wise
+      - name: Save results
+        run: |
+          git config user.name "nepse-advisor-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add data/today.json data/verdict.txt data/research.json
+          git commit -m "daily run" || echo "nothing to commit"
+          git push

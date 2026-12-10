@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hamro Portfolio</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#F6F3EC;color:#1B2A2F;font:16px/1.5 Inter,system-ui,-apple-system,"Segoe UI","Noto Sans Devanagari",sans-serif}
+.btn{white-space:nowrap}
+button,input,select{font:inherit}button{cursor:pointer;color:inherit}
+:focus-visible{outline:3px solid #0E6B5C;outline-offset:2px}
+header{background:#fff;border-bottom:1px solid #E4DED2;position:sticky;top:0;z-index:5}
+.wrap{max-width:900px;margin:0 auto;padding:0 16px}
+.top{display:flex;align-items:center;gap:12px;padding:10px 0}
+.brand{font-weight:700;font-size:18px;color:#0E4F46;flex:1}
+.lang{height:40px;border:1px solid #CFC7B8;background:#fff;border-radius:20px;padding:0 14px;font-weight:600}
+nav{display:flex;gap:4px;overflow-x:auto;padding-bottom:8px}
+nav button{flex:1 0 auto;min-height:44px;border:0;background:none;border-radius:10px;padding:0 14px;font-weight:600;color:#3F4A4D}
+nav button.on{background:#0E4F46;color:#fff}
+main{padding:16px 0 64px;display:flex;flex-direction:column;gap:14px}
+.card{background:#fff;border:1px solid #E4DED2;border-radius:16px;padding:16px}
+h2{margin:0 0 8px;font-size:20px}h3{margin:0 0 6px;font-size:17px}
+.muted{color:#5D6A6D;font-size:14px}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{min-height:44px;border-radius:22px;border:1px solid #CFC7B8;background:#fff;padding:0 18px;font-weight:600}
+.chip.on{background:#0E4F46;color:#fff;border-color:#0E4F46}
+.tiles{display:flex;gap:10px;flex-wrap:wrap}
+.tile{flex:1 1 150px;background:#fff;border:1px solid #E4DED2;border-radius:16px;padding:14px}
+.tile b{display:block;font-size:24px;line-height:1.2}
+.g{color:#14573A}.r{color:#8C1D18}
+.tag{display:inline-block;min-width:60px;text-align:center;padding:4px 10px;border-radius:8px;font-weight:700;font-size:14px}
+.Buy,.Watch{background:#DDF3E6;color:#14573A}.Hold,.None{background:#ECE7DC;color:#3F4A4D}.Reduce,.Sell{background:#FBE0DC;color:#8C1D18}
+.banner{border-radius:12px;padding:12px 14px;background:#FFF1D6;color:#5A3700;font-size:15px}
+.row{display:flex;align-items:center;gap:10px;padding:12px 0;border-top:1px solid #EFEAE0;flex-wrap:wrap}
+.row:first-of-type{border-top:0}
+.grow{flex:1 1 140px;min-width:0}
+label.f{display:flex;flex-direction:column;gap:4px;font-size:13px;font-weight:600;color:#3F4A4D;flex:1 1 140px}
+input,select{height:44px;border:1px solid #CFC7B8;border-radius:10px;padding:0 12px;font-size:16px;background:#fff;color:#1B2A2F;width:100%}
+.btn{min-height:44px;border-radius:12px;border:2px solid #0E4F46;background:#fff;color:#0E4F46;font-weight:700;padding:0 16px}
+.btn.fill{background:#0E4F46;color:#fff}
+.form{display:flex;gap:10px;flex-wrap:wrap;align-items:flex-end}
+.err{color:#8C1D18;font-weight:600;font-size:14px;margin-top:8px}.ok{color:#14573A;font-weight:600;font-size:14px;margin-top:8px}
+.cd{display:flex;gap:8px;margin:8px 0}
+.cd div{flex:1;background:#F6F3EC;border-radius:12px;padding:8px 0;text-align:center}
+.cd b{display:block;font-size:22px;line-height:1.1}.cd span{font-size:12px;color:#5D6A6D}
+details summary{cursor:pointer;min-height:44px;display:flex;align-items:center;gap:10px}
+.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;min-width:520px}
+td,th{padding:10px 8px;border-top:1px solid #EFEAE0;text-align:right;font-size:15px}th{font-size:13px;color:#5D6A6D;border-top:0}
+td:first-child,th:first-child{text-align:left}
+table.nm{min-width:0}summary span,.tile b{white-space:nowrap}
+.pin{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.pin input{max-width:150px}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div class="top"><div class="brand">Hamro Portfolio</div><button class="lang" id="lang" aria-label="Language"></button></div>
+  <nav id="nav" aria-label="Sections"></nav>
+</div></header>
+<div class="wrap"><main id="app" aria-live="polite">Loading…</main></div>
+<script>
+const T = {
+  en: {today:'Today',shares:'My shares',ipo:'IPO',market:'Market',practice:'Practice',settings:'Settings',all:'All',value:'Total value',day:'Today',pl:'Profit or loss',tax:'Tax if all sold',
+    nostock:'No shares added yet. Open "My shares" to add the first one.',updated:'Prices from',rules:'These are rule-based scores, not predictions. Not financial advice.',
+    why:'Why',buyq:'Buy about',howmany:'How many?',pin:'PIN to make changes',unlock:'Unlock',setpin:'Create a PIN (4 to 8 digits)',save:'Save',add:'Add',addm:'Add a family member',addt:'Add a transaction',
+    person:'Person',type:'Type',sym:'Stock symbol',qty:'Shares',price:'Price per share',name:'Name',ipoh:'IPO countdowns',closesin:'Closes in',opensin:'Opens in',closed:'Closed',days:'days',hrs:'hours',min:'min',sec:'sec',
+    oname:'Company',opens:'Opens on',closes:'Closes on',remove:'Remove',undo:'Undo last entry',recent:'Recent entries',topp:'Top scores today',calc:'How many shares?',
+    cash:'Cash set aside for new buys (Rs)',risk:'Most you accept losing on one trade (%)',maxs:'Most in one stock (%)',res:'Cash always kept back (%)',stopp:'Default stop below buy price (%)',cgt:'Capital gains tax (%)',
+    ipohint:'Times are estimated as 10:00 opening and 17:00 closing, Nepal time. Check MeroShare for the exact times. Apply in MeroShare yourself.',verdict:'Does the model work?'},
+  ne: {today:'आज',shares:'मेरा सेयर',ipo:'आईपीओ',market:'बजार',practice:'अभ्यास',settings:'सेटिङ',all:'सबै',value:'कुल मूल्य',day:'आज',pl:'नाफा वा नोक्सान',tax:'सबै बेच्दा कर',
+    nostock:'अहिलेसम्म सेयर थपिएको छैन। "मेरा सेयर" खोलेर पहिलो थप्नुहोस्।',updated:'मूल्य मिति',rules:'यी नियममा आधारित अंक हुन्, भविष्यवाणी होइनन्। लगानी सल्लाह होइन।',
+    why:'किन',buyq:'करिब किन्ने',howmany:'कति?',pin:'परिवर्तन गर्न पिन',unlock:'खोल्नुहोस्',setpin:'पिन बनाउनुहोस् (४ देखि ८ अंक)',save:'सुरक्षित गर्नुहोस्',add:'थप्नुहोस्',addm:'परिवारको सदस्य थप्नुहोस्',addt:'कारोबार थप्नुहोस्',
+    person:'व्यक्ति',type:'किसिम',sym:'सेयर चिह्न',qty:'कित्ता',price:'प्रति कित्ता मूल्य',name:'नाम',ipoh:'आईपीओ गणना',closesin:'बन्द हुन बाँकी',opensin:'खुल्न बाँकी',closed:'बन्द भयो',days:'दिन',hrs:'घण्टा',min:'मिनेट',sec:'सेकेन्ड',
+    oname:'कम्पनी',opens:'खुल्ने मिति',closes:'बन्द हुने मिति',remove:'हटाउनुहोस्',undo:'अन्तिम प्रविष्टि फिर्ता',recent:'हालका प्रविष्टि',topp:'आजका उच्च अंक',calc:'कति कित्ता?',
+    cash:'नयाँ किनमेलका लागि छुट्याएको रकम (रु)',risk:'एक कारोबारमा सहन सक्ने नोक्सान (%)',maxs:'एक सेयरमा बढीमा (%)',res:'सधैं बचाइराख्ने रकम (%)',stopp:'किनेको मूल्यभन्दा तल रोक (%)',cgt:'पूँजीगत लाभ कर (%)',
+    ipohint:'समय अनुमानित हो: खुल्ने १०:०० र बन्द हुने १७:००, नेपाल समय। सही समय मेरो सेयरमा हेर्नुहोस्। आवेदन आफैं मेरो सेयरमा दिनुहोस्।',verdict:'मोडेलले काम गर्छ?'}
+};
+const WORD = {en:{Buy:'Buy',Watch:'Watch',Hold:'Hold',Reduce:'Reduce',Sell:'Sell',None:'No score'},ne:{Buy:'किन्ने',Watch:'हेर्ने',Hold:'राख्ने',Reduce:'घटाउने',Sell:'बेच्ने',None:'अंक छैन'}};
+const VERD = {en:{'edge':'The test found an edge.','weak edge':'The test found a weak edge. Treat scores with care.','no reliable edge':'The test found no reliable edge. Use the scores for discipline and sizing, not as a forecast.','not enough data':'Not enough data to judge the model yet.','unknown':'The model has not been tested yet.'},
+  ne:{'edge':'परीक्षणमा फाइदा देखियो।','weak edge':'परीक्षणमा कमजोर फाइदा देखियो। अंकलाई सावधानीसँग लिनुहोस्।','no reliable edge':'परीक्षणमा भरपर्दो फाइदा देखिएन। अंकलाई अनुशासन र मात्राका लागि प्रयोग गर्नुहोस्, भविष्यवाणीका रूपमा होइन।','not enough data':'मोडेल जाँच्न पर्याप्त तथ्यांक छैन।','unknown':'मोडेल अझै जाँचिएको छैन।'}};
+let S = null, tab = 'today', member = 'All', lang = localStorage.getItem('hp_lang') || 'en', pin = '', msg = {}, openSym = null, sizeRes = {};
+const t = k => (T[lang][k] || T.en[k] || k);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const rs = n => (n < 0 ? '−' : '') + 'Rs ' + Math.abs(Math.round(n)).toLocaleString('en-IN');
+const sg = n => (n >= 0 ? '+' : '−') + 'Rs ' + Math.abs(Math.round(n)).toLocaleString('en-IN');
+const cls = n => n >= 0 ? 'g' : 'r';
+
+async function api(path, body) {
+  const r = await fetch(path, body ? {method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify(Object.assign({pin}, body))} : {});
+  const j = await r.json().catch(() => ({error:'Bad reply'}));
+  return {ok: r.ok, ...j};
+}
+async function load() { S = await (await fetch('/api/state')).json(); render(); }
+function setMsg(k, ok, text) { msg = {}; msg[k] = {ok, text}; render(); }
+const M = k => msg[k] ? `<div class="${msg[k].ok ? 'ok' : 'err'}" role="${msg[k].ok ? 'status' : 'alert'}">${esc(msg[k].text)}</div>` : '';
+
+function pinBox() {
+  if (!S.pin_set) return `<div class="card"><h3>${t('setpin')}</h3><div class="pin"><input id="newpin" type="password" inputmode="numeric" autocomplete="new-password" aria-label="${t('setpin')}"><button class="btn fill" onclick="doSetPin()">${t('save')}</button></div>${M('pin')}</div>`;
+  if (!pin) return `<div class="card"><h3>${t('pin')}</h3><div class="pin"><input id="pinin" type="password" inputmode="numeric" autocomplete="current-password" aria-label="${t('pin')}"><button class="btn" onclick="doUnlock()">${t('unlock')}</button></div>${M('pin')}</div>`;
+  return '';
+}
+async function doSetPin() { const v = document.getElementById('newpin').value; const r = await api('/api/pin', {new: v}); if (r.ok) { pin = v; await load(); } else setMsg('pin', false, r.error); }
+async function doUnlock() { pin = document.getElementById('pinin').value; const r = await api('/api/settings', S.ledger.settings); if (r.ok) { setMsg('pin', true, 'Unlocked'); } else { pin = ''; setMsg('pin', false, r.error); } }
+
+function chips() {
+  return `<div class="chips" role="group">${['All', ...S.ledger.people].map(p => `<button class="chip ${member === p ? 'on' : ''}" aria-pressed="${member === p}" data-m="${esc(p)}" onclick="member=this.dataset.m;render()">${p === 'All' ? t('all') : esc(p)}</button>`).join('')}</div>`;
+}
+function banner() {
+  const v = S.today.model_verdict || 'unknown';
+  return `<div class="banner"><b>${t('verdict')}</b> ${esc((VERD[lang] || VERD.en)[v] || v)}<br><span class="muted">${t('updated')} ${esc(S.today.date || '—')}. ${t('rules')}</span></div>`;
+}
+
+function viewToday() {
+  const rows = S.holdings.filter(h => member === 'All' || h.person === member);
+  const tot = S.totals[member] || {value:0, pl:0, day:0, tax:0, count:0};
+  let h = chips() + `<div class="tiles"><div class="tile"><span class="muted">${t('value')}</span><b>${rs(tot.value)}</b></div><div class="tile"><span class="muted">${t('day')}</span><b class="${cls(tot.day)}">${sg(tot.day)}</b></div><div class="tile"><span class="muted">${t('pl')}</span><b class="${cls(tot.pl)}">${sg(tot.pl)}</b></div><div class="tile"><span class="muted">${t('tax')}</span><b>${rs(tot.tax)}</b></div></div>` + banner();
+  if (!rows.length) return h + `<div class="card">${t('nostock')}</div>`;
+  const order = {Sell:0, Reduce:1, Buy:2, Watch:3, Hold:4, 'No score':5};
+  rows.sort((a, b) => (order[a.advice.word] ?? 9) - (order[b.advice.word] ?? 9));
+  h += rows.map(r => {
+    const w = r.advice.word === 'No score' ? 'None' : r.advice.word;
+    return `<details class="card"><summary><span class="tag ${w}">${esc((WORD[lang] || WORD.en)[w])}</span><b>${esc(r.symbol)}</b><span class="muted grow">${member === 'All' ? esc(r.person) + ' · ' : ''}${r.qty}</span><span class="${cls(r.pl)}">${sg(r.pl)}</span></summary>
+      <div class="muted">${r.priced ? '' : 'Price not loaded yet, showing your cost. '}${rs(r.price)} · avg cost ${r.wacc} · ${esc(r.advice.note)}</div>
+      ${r.advice.action ? `<div><b>${esc(r.advice.action)}</b></div>` : ''}
+      ${r.why.length ? `<div class="muted">${t('why')}: ${r.why.map(esc).join('; ')}.</div>` : ''}</details>`;
+  }).join('');
+  return h;
+}
+
+function viewShares() {
+  const people = S.ledger.people;
+  let h = pinBox() + chips();
+  const rows = S.holdings.filter(r => member === 'All' || r.person === member);
+  h += `<div class="card scroll"><table><tr><th>Stock</th><th>Owner</th><th>Shares</th><th>Avg cost</th><th>Price</th><th>Value</th><th>Profit</th></tr>${rows.map(r => `<tr><td><b>${esc(r.symbol)}</b></td><td>${esc(r.person)}</td><td>${r.qty}</td><td>${r.wacc}</td><td>${r.price}</td><td>${rs(r.value)}</td><td class="${cls(r.pl)}">${sg(r.pl)}</td></tr>`).join('') || `<tr><td colspan="7" class="muted">${t('nostock')}</td></tr>`}</table></div>`;
+  h += `<div class="card"><h2>${t('addm')}</h2><div class="form"><label class="f">${t('name')}<input id="pname" maxlength="20"></label><button class="btn fill" onclick="addPerson()">${t('add')}</button></div>${M('person')}</div>`;
+  h += `<div class="card"><h2>${t('addt')}</h2><div class="form">
+    <label class="f">${t('person')}<select id="tp">${people.map(p => `<option ${p === member ? 'selected' : ''}>${esc(p)}</option>`).join('')}</select></label>
+    <label class="f">${t('type')}<select id="tt">${['Buy','Sell','Bonus','Right','Dividend'].map(x => `<option>${x}</option>`).join('')}</select></label>
+    <label class="f">${t('sym')}<input id="ts" placeholder="NABIL" autocapitalize="characters"></label>
+    <label class="f">${t('qty')}<input id="tq" type="number" min="1" inputmode="numeric"></label>
+    <label class="f">${t('price')}<input id="tpr" type="number" min="0" step="any" inputmode="decimal"></label>
+    <button class="btn fill" onclick="addTxn()">${t('add')}</button></div>${M('txn')}</div>`;
+  h += `<div class="card"><h2>${t('recent')}</h2>${S.ledger.txns.slice(0, 12).map(x => `<div class="row"><span class="muted">${esc(x.date)}</span><b>${esc(x.person)}</b><span>${esc(x.type)}</span><b>${esc(x.symbol)}</b><span>${x.qty} × ${x.price || '—'}</span></div>`).join('') || '<span class="muted">—</span>'}
+    <div style="margin-top:8px"><button class="btn" onclick="undo()">${t('undo')}</button></div>${M('undo')}</div>`;
+  return h;
+}
+async function addPerson() { const r = await api('/api/person', {name: document.getElementById('pname').value}); if (r.ok) { await load(); setMsg('person', true, 'Added'); } else setMsg('person', false, r.error); }
+async function addTxn() {
+  const g = id => document.getElementById(id).value;
+  const r = await api('/api/txn', {person: g('tp'), type: g('tt'), symbol: g('ts'), qty: g('tq'), price: g('tpr')});
+  if (r.ok) { await load(); setMsg('txn', true, 'Added to the ledger.'); } else setMsg('txn', false, r.error);
+}
+async function undo() { const r = await api('/api/undo', {}); if (r.ok) { await load(); setMsg('undo', true, 'Removed the last entry.'); } else setMsg('undo', false, r.error); }
+
+const NPT = d => new Date(d);
+function cdParts(ms) {
+  const s = Math.max(0, Math.floor(ms / 1000));
+  return [[Math.floor(s / 86400), 'days'], [Math.floor(s % 86400 / 3600), 'hrs'], [Math.floor(s % 3600 / 60), 'min'], [s % 60, 'sec']];
+}
+function viewIpo() {
+  const now = Date.now();
+  const items = S.ledger.ipos.map((p, i) => ({...p, i, o: NPT(p.opens + 'T10:00:00+05:45').getTime(), c: NPT(p.closes + 'T17:00:00+05:45').getTime()})).sort((a, b) => a.o - b.o);
+  let h = pinBox() + `<div class="card"><h2>${t('ipoh')}</h2><div class="muted">${t('ipohint')}</div></div>`;
+  h += items.map(p => {
+    const state = now < p.o ? 'soon' : now <= p.c ? 'open' : 'closed';
+    const target = state === 'soon' ? p.o : p.c;
+    const label = state === 'soon' ? t('opensin') : state === 'open' ? t('closesin') : t('closed');
+    return `<div class="card"><h3>${esc(p.name)}</h3><div class="muted">${esc(p.opens)} → ${esc(p.closes)} · min 10 units</div>
+      ${state === 'closed' ? `<div class="muted">${label}</div>` : `<div class="muted">${label}</div><div class="cd" data-target="${target}">${cdParts(target - now).map(([n, u]) => `<div><b>${n}</b><span>${t(u)}</span></div>`).join('')}</div>`}
+      <button class="btn" onclick="rmIpo(${p.i})">${t('remove')}</button></div>`;
+  }).join('') || '';
+  h += `<div class="card"><h2>${t('add')}</h2><div class="form"><label class="f">${t('oname')}<input id="in" maxlength="40"></label><label class="f">${t('opens')}<input id="io" type="date"></label><label class="f">${t('closes')}<input id="ic" type="date"></label><button class="btn fill" onclick="addIpo()">${t('add')}</button></div>${M('ipo')}</div>`;
+  return h;
+}
+async function addIpo() { const g = id => document.getElementById(id).value; const r = await api('/api/ipo', {name: g('in'), opens: g('io'), closes: g('ic')}); if (r.ok) { await load(); } else setMsg('ipo', false, r.error); }
+async function rmIpo(i) { const r = await api('/api/ipo/remove', {index: i}); if (r.ok) await load(); else setMsg('ipo', false, r.error); }
+setInterval(() => {
+  document.querySelectorAll('.cd[data-target]').forEach(el => {
+    const left = +el.dataset.target - Date.now();
+    el.innerHTML = cdParts(left).map(([n, u]) => `<div><b>${n}</b><span>${t(u)}</span></div>`).join('');
+  });
+}, 1000);
+
+
+function researchCard() {
+  const r = S.research || {}; if (!r.holdout) return '';
+  const h = r.holdout, m = {'ridge_rules5':'five price and volume signals','ridge_extended':'twelve price and volume signals','gbm_extended':'a tree model on twelve signals'};
+  return `<div class="card"><h3>${t('verdict')}</h3><div>We tested the model on past NEPSE prices it had never seen (from ${esc(r.holdout_start)} on). It picked the 10 top-scored stocks every 10 trading days, after fees and tax. Model: ${esc(m[r.chosen] || r.chosen)}.</div>
+  <div class="tiles" style="margin-top:8px"><div class="tile"><span class="muted">Vs the market, per 10 days</span><b class="${cls(h.excess)}">${h.excess >= 0 ? '+' : '−'}${Math.abs(h.excess)}%</b></div><div class="tile"><span class="muted">Beat the market</span><b>${Math.round(h.hit * 100)}% of the time</b></div><div class="tile"><span class="muted">Verdict</span><b style="white-space:normal;font-size:18px">${esc(r.verdict || '')}</b></div></div>
+  <div class="muted">${h.n} periods tested. A reliable edge would need to beat the market clearly and repeatedly. Past results do not promise future ones.</div></div>`;
+}
+
+function viewMarket() {
+  const ps = S.picks.slice(0, 15);
+  let h = banner() + researchCard() + `<div class="card"><h2>${t('topp')}</h2><div class="muted">${S.all_picks} stocks scored. Only stocks with enough trading are scored.</div><div class="scroll"><table class="nm"><tr><th>Stock</th><th>Score</th><th>Word</th><th></th></tr>${ps.map(p => `<tr><td><b>${esc(p.symbol)}</b></td><td>${p.score}</td><td><span class="tag ${p.band}">${esc(WORD[lang][p.band])}</span></td><td><button class="btn" data-s="${esc(p.symbol)}" onclick="sizeFor(this.dataset.s)">${t('howmany')}</button></td></tr>`).join('')}</table></div></div>`;
+  if (sizeRes.symbol) {
+    const r = sizeRes;
+    h += `<div class="card"><h3>${t('calc')} ${esc(r.symbol)}</h3>${r.ok ? `<div style="font-size:24px;font-weight:700">${t('buyq')} ${r.shares}</div><div class="muted">Buy near ${r.entry}, stop ${r.stop}. Limited by ${esc(r.why)}. Most you lose if the stop is hit: ${rs(r.max_loss)}. Cost with fees about ${rs(r.cost)}.</div><div class="muted">By risk ${r.by_risk} · by one-stock limit ${r.by_cap} · by cash kept back ${r.by_cash}</div>` : `<div class="err">${esc(r.error)}</div>`}</div>`;
+  }
+  const n = S.today.news; if (n && n.items && n.items.length) h += `<div class="card"><h3>News</h3>${n.items.map(i => `<div class="row"><b>${esc(i.symbol)}</b><span>${esc(i.why)}</span></div>`).join('')}</div>`;
+  return h;
+}
+async function sizeFor(sym) { const r = await (await fetch('/api/size?symbol=' + encodeURIComponent(sym))).json(); sizeRes = Object.assign({symbol: sym}, r); render(); }
+
+function chartSvg(curve) {
+  if (curve.length < 2) return '<div class="muted">The chart appears after two trading days.</div>';
+  const W = 340, H = 130, all = curve.flatMap(c => [c.e, c.m]), lo = Math.min(...all, 100) - 1, hi = Math.max(...all, 100) + 1;
+  const x = i => 8 + i * (W - 16) / (curve.length - 1), y = v => H - 8 - (v - lo) / (hi - lo) * (H - 16);
+  const line = k => curve.map((c, i) => x(i).toFixed(1) + ',' + y(c[k]).toFixed(1)).join(' ');
+  return `<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="Practice account against the market"><line x1="8" x2="${W - 8}" y1="${y(100)}" y2="${y(100)}" stroke="#CFC7B8" stroke-dasharray="4 3"/><polyline fill="none" stroke="#888780" stroke-width="2" points="${line('m')}"/><polyline fill="none" stroke="#0E4F46" stroke-width="2.5" points="${line('e')}"/></svg>
+  <div class="muted"><span style="color:#0E4F46">■</span> Practice account &nbsp; <span style="color:#888780">■</span> Market (equal-weight)</div>`;
+}
+function viewPractice() {
+  const p = S.paper;
+  if (!p) return `<div class="card">No prices loaded yet, so the practice account has not started.</div>`;
+  const d = p.return_pct - p.market_pct;
+  let h = `<div class="banner"><b>Practice only.</b> Pretend money, real closing prices. It follows the app's own suggestions with fixed rules, after fees and tax. Check it most days and judge it over at least 3 months, not a few days.</div>`;
+  h += `<div class="tiles"><div class="tile"><span class="muted">Practice value</span><b>${rs(p.equity)}</b><span class="muted">started with ${rs(p.start)}</span></div><div class="tile"><span class="muted">Return</span><b class="${cls(p.return_pct)}">${p.return_pct >= 0 ? '+' : '−'}${Math.abs(p.return_pct)}%</b></div><div class="tile"><span class="muted">Market</span><b class="${cls(p.market_pct)}">${p.market_pct >= 0 ? '+' : '−'}${Math.abs(p.market_pct)}%</b><span class="muted">${d >= 0 ? 'ahead by' : 'behind by'} ${Math.abs(d).toFixed(2)} points</span></div><div class="tile"><span class="muted">Days tracked</span><b>${p.days}</b><span class="muted">${p.days < 60 ? 'too early to judge' : 'enough to start judging'}</span></div></div>`;
+  h += `<div class="card">${chartSvg(p.curve)}</div>`;
+  h += `<div class="card"><h2>Open practice trades</h2>${p.positions.map(x => `<div class="row"><b>${esc(x.symbol)}</b><span class="grow muted">${x.qty} shares · bought ${x.entry} · stop ${x.stop} · day ${x.days}</span><span class="${cls(x.price - x.entry)}">${sg(x.qty * (x.price - x.entry))}</span></div>`).join('') || '<span class="muted">None. The app buys only when a stock scores Watch or Buy.</span>'}</div>`;
+  h += `<div class="card"><h2>Finished trades</h2><div class="muted">${p.closed} closed${p.win_rate === null ? '' : ' · ' + Math.round(p.win_rate * 100) + '% made money'} · biggest dip ${p.max_drawdown_pct}%</div>${p.trades.map(x => `<div class="row"><b>${esc(x.symbol)}</b><span class="grow muted">${esc(x.opened)} to ${esc(x.closed)} · ${esc(x.reason)}</span><span class="${cls(x.pnl)}">${sg(x.pnl)}</span></div>`).join('')}</div>`;
+  h += pinBox() + `<div class="card"><button class="btn" onclick="resetPaper()">Start the practice account over</button>${M('paper')}</div>`;
+  return h;
+}
+async function resetPaper() { if (!confirm('Start the practice account over with fresh pretend money?')) return; const r = await api('/api/paper/reset', {}); if (r.ok) await load(); else setMsg('paper', false, r.error); }
+
+function viewSettings() {
+  const s = S.ledger.settings, f = (id, k, lbl, step) => `<label class="f">${t(lbl)}<input id="${id}" type="number" step="${step}" value="${s[k]}"></label>`;
+  return pinBox() + `<div class="card"><h2>${t('settings')}</h2><div class="form">${f('s_cash', 'cash', 'cash', 1000)}${f('s_risk', 'risk', 'risk', 0.25)}${f('s_max', 'max_stock', 'maxs', 1)}${f('s_res', 'reserve', 'res', 1)}${f('s_stop', 'stop_pct', 'stopp', 0.5)}${f('s_cgt', 'cgt', 'cgt', 0.5)}<button class="btn fill" onclick="saveSettings()">${t('save')}</button></div>${M('set')}</div>
+  <div class="card muted">Shares to buy = the smallest of: (cash × risk %) ÷ (buy price − stop price), the one-stock limit, and cash minus the amount kept back.</div>`;
+}
+async function saveSettings() {
+  const g = id => document.getElementById(id).value;
+  const r = await api('/api/settings', {cash: g('s_cash'), risk: g('s_risk'), max_stock: g('s_max'), reserve: g('s_res'), stop_pct: g('s_stop'), cgt: g('s_cgt')});
+  if (r.ok) { await load(); setMsg('set', true, 'Saved.'); } else setMsg('set', false, r.error);
+}
+
+function render() {
+  document.documentElement.lang = lang === 'ne' ? 'ne' : 'en';
+  document.getElementById('lang').textContent = lang === 'en' ? 'ने' : 'EN';
+  document.getElementById('nav').innerHTML = ['today','shares','ipo','market','practice','settings'].map(k => `<button class="${tab === k ? 'on' : ''}" aria-current="${tab === k}" onclick="tab='${k}';msg={};render()">${t(k)}</button>`).join('');
+  if (!S) return;
+  const v = {today: viewToday, shares: viewShares, ipo: viewIpo, market: viewMarket, practice: viewPractice, settings: viewSettings}[tab];
+  const active = document.activeElement && document.activeElement.id;
+  document.getElementById('app').innerHTML = v();
+  if (active) { const el = document.getElementById(active); if (el) el.focus(); }
+}
+document.getElementById('lang').onclick = () => { lang = lang === 'en' ? 'ne' : 'en'; localStorage.setItem('hp_lang', lang); render(); };
+load();
+</script>
+</body>
+</html>
