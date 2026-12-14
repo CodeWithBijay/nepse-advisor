@@ -1,5 +1,5 @@
 {
- "date": "2026-12-08",
+ "date": "2026-12-11",
  "model_verdict": "no reliable edge",
  "note": "Rules-based score. Not a price prediction. Not financial advice.",
  "picks": [
@@ -25,25 +25,44 @@
    ]
   },
   {
+   "symbol": "CKHL",
+   "score": 6.5,
+   "band": "Watch",
+   "why": [
+    "momentum is turning up",
+    "price is near the low of its 60-day range",
+    "price is below its 50-day average"
+   ]
+  },
+  {
    "symbol": "JFL",
    "score": 6.5,
    "band": "Watch",
    "why": [
-    "trading volume is rising with the price",
     "price is near the low of its 60-day range",
+    "trading volume is rising with the price",
+    "price is below its 50-day average"
+   ]
+  },
+  {
+   "symbol": "SOHL",
+   "score": 6.5,
+   "band": "Watch",
+   "why": [
+    "price is near the low of its 60-day range",
+    "trading volume is rising with the price",
     "price is below its 50-day average",
     "momentum is turning down"
    ]
   },
   {
-   "symbol": "EDBL",
+   "symbol": "LEC",
    "score": 6.4,
    "band": "Watch",
    "why": [
     "price is near the low of its 60-day range",
     "trading volume is rising with the price",
-    "price is below its 50-day average",
-    "momentum is turning down"
+    "price is below its 50-day average"
    ]
   },
   {
@@ -54,17 +73,6 @@
     "price is near the low of its 60-day range",
     "trading volume is rising with the price",
     "price is below its 50-day average"
-   ]
-  },
-  {
-   "symbol": "SOHL",
-   "score": 6.4,
-   "band": "Watch",
-   "why": [
-    "price is near the low of its 60-day range",
-    "trading volume is rising with the price",
-    "price is below its 50-day average",
-    "momentum is turning down"
    ]
   },
   {
@@ -83,9 +91,19 @@
    "band": "Watch",
    "why": [
     "trading volume is rising with the price",
-    "it has been sold down recently",
-    "price is below its 50-day average",
-    "momentum is turning down"
+    "price is near the low of its 60-day range",
+    "price is below its 50-day average"
+   ]
+  },
+  {
+   "symbol": "NFS",
+   "score": 6.3,
+   "band": "Watch",
+   "why": [
+    "momentum is turning up",
+    "price is above its 50-day average",
+    "price is near the high of its 60-day range",
+    "it has run up fast recently"
    ]
   },
   {
@@ -99,17 +117,8 @@
    ]
   },
   {
-   "symbol": "UHEWA",
+   "symbol": "SADBL",
    "score": 6.3,
-   "band": "Watch",
-   "why": [
-    "trading volume is rising with the price",
-    "price is near the low of its 60-day range"
-   ]
-  },
-  {
-   "symbol": "DHEL",
-   "score": 6.2,
    "band": "Watch",
    "why": [
     "price is near the low of its 60-day range",
@@ -118,12 +127,23 @@
    ]
   },
   {
-   "symbol": "LEC",
+   "symbol": "GILB",
    "score": 6.2,
    "band": "Watch",
    "why": [
     "price is near the low of its 60-day range",
     "trading volume is rising with the price",
+    "price is below its 50-day average",
+    "momentum is turning down"
+   ]
+  },
+  {
+   "symbol": "KDL",
+   "score": 6.2,
+   "band": "Watch",
+   "why": [
+    "price is near the low of its 60-day range",
+    "it has been sold down recently",
     "price is below its 50-day average"
    ]
   },
@@ -139,12 +159,22 @@
    ]
   },
   {
-   "symbol": "NICL",
+   "symbol": "NHPC",
    "score": 6.2,
    "band": "Watch",
    "why": [
     "price is near the low of its 60-day range",
     "trading volume is rising with the price",
+    "price is below its 50-day average"
+   ]
+  },
+  {
+   "symbol": "NICL",
+   "score": 6.2,
+   "band": "Watch",
+   "why": [
+    "price is near the low of its 60-day range",
+    "it has been sold down recently",
     "price is below its 50-day average"
    ]
   },
@@ -159,7 +189,50 @@
    ]
   },
   {
-   "symbol": "ANLB",
+   "symbol": "UMRH",
+   "score": 6.2,
+   "band": "Watch",
+   "why": [
+    "price is near the low of its 60-day range",
+    "it has been sold down recently",
+    "price is below its 50-day average",
+    "momentum is turning down"
+   ]
+  },
+  {
+   "symbol": "AKJCL",
+   "score": 6.1,
+   "band": "Watch",
+   "why": [
+    "price is near the low of its 60-day range",
+    "it has been sold down recently",
+    "price is below its 50-day average",
+    "momentum is turning down"
+   ]
+  },
+  {
+   "symbol": "API",
+   "score": 6.1,
+   "band": "Watch",
+   "why": [
+    "price is near the low of its 60-day range",
+    "trading volume is rising with the price",
+    "price is below its 50-day average",
+    "momentum is turning down"
+   ]
+  },
+  {
+   "symbol": "BHPL",
+   "score": 6.1,
+   "band": "Watch",
+   "why": [
+    "price is near the low of its 60-day range",
+    "it has been sold down recently",
+    "price is below its 50-day average"
+   ]
+  },
+  {
+   "symbol": "BPCL",
    "score": 6.1,
    "band": "Watch",
    "why": [
@@ -180,7 +253,58 @@
    ]
   },
   {
-   "symbol": "GBLBS",
+   "symbol": "DHEL",
+   "score": 6.1,
+   "band": "Watch",
+   "why": [
+    "price is near the low of its 60-day range",
+    "trading volume is rising with the price",
+    "price is below its 50-day average"
+   ]
+  },
+  {
+   "symbol": "JOSHI",
+   "score": 6.1,
+   "band": "Watch",
+   "why": [
+    "price is near the low of its 60-day range",
+    "trading volume is rising with the price",
+    "price is below its 50-day average"
+   ]
+  },
+  {
+   "symbol": "KBSH",
+   "score": 6.1,
+   "band": "Watch",
+   "why": [
+    "price is near the low of its 60-day range",
+    "it has been sold down recently",
+    "price is below its 50-day average"
+   ]
+  },
+  {
+   "symbol": "LICN",
+   "score": 6.1,
+   "band": "Watch",
+   "why": [
+    "trading volume is rising with the price",
+    "it has been sold down recently",
+    "price is below its 50-day average",
+    "momentum is turning down"
+   ]
+  },
+  {
+   "symbol": "MLBBL",
+   "score": 6.1,
+   "band": "Watch",
+   "why": [
+    "price is near the low of its 60-day range",
+    "momentum is turning up",
+    "price is below its 50-day average"
+   ]
+  },
+  {
+   "symbol": "NGPL",
    "score": 6.1,
    "band": "Watch",
    "why": [
@@ -191,36 +315,7 @@
    ]
   },
   {
-   "symbol": "HATHY",
-   "score": 6.1,
-   "band": "Watch",
-   "why": [
-    "price is near the low of its 60-day range",
-    "momentum is turning up",
-    "price is below its 50-day average"
-   ]
-  },
-  {
-   "symbol": "NHPC",
-   "score": 6.1,
-   "band": "Watch",
-   "why": [
-    "price is near the low of its 60-day range",
-    "trading volume is rising with the price",
-    "price is below its 50-day average"
-   ]
-  },
-  {
-   "symbol": "NIL",
-   "score": 6.1,
-   "band": "Watch",
-   "why": [
-    "price is near the low of its 60-day range",
-    "trading volume is rising with the price"
-   ]
-  },
-  {
-   "symbol": "SANVI",
+   "symbol": "NLG",
    "score": 6.1,
    "band": "Watch",
    "why": [
@@ -230,12 +325,74 @@
    ]
   },
   {
-   "symbol": "BHPL",
-   "score": 6.0,
-   "band": "Hold",
+   "symbol": "NRIC",
+   "score": 6.1,
+   "band": "Watch",
    "why": [
     "price is near the low of its 60-day range",
+    "it has been sold down recently",
+    "price is below its 50-day average"
+   ]
+  },
+  {
+   "symbol": "PMLI",
+   "score": 6.1,
+   "band": "Watch",
+   "why": [
     "trading volume is rising with the price",
+    "price is near the low of its 60-day range",
+    "price is below its 50-day average"
+   ]
+  },
+  {
+   "symbol": "RBCL",
+   "score": 6.1,
+   "band": "Watch",
+   "why": [
+    "price is above its 50-day average",
+    "momentum is turning up",
+    "price is near the high of its 60-day range",
+    "it has run up fast recently"
+   ]
+  },
+  {
+   "symbol": "SAGAR",
+   "score": 6.1,
+   "band": "Watch",
+   "why": [
+    "price is near the low of its 60-day range",
+    "it has been sold down recently",
+    "price is below its 50-day average",
+    "momentum is turning down"
+   ]
+  },
+  {
+   "symbol": "SALICO",
+   "score": 6.1,
+   "band": "Watch",
+   "why": [
+    "price is near the low of its 60-day range",
+    "it has been sold down recently",
+    "price is below its 50-day average"
+   ]
+  },
+  {
+   "symbol": "SHIVM",
+   "score": 6.1,
+   "band": "Watch",
+   "why": [
+    "trading volume is rising with the price",
+    "price is near the low of its 60-day range",
+    "price is below its 50-day average"
+   ]
+  },
+  {
+   "symbol": "SKBBL",
+   "score": 6.1,
+   "band": "Watch",
+   "why": [
+    "price is near the low of its 60-day range",
+    "it has been sold down recently",
     "price is below its 50-day average"
    ]
   },
@@ -251,28 +408,18 @@
    ]
   },
   {
-   "symbol": "JOSHI",
+   "symbol": "HDHPC",
    "score": 6.0,
    "band": "Watch",
    "why": [
+    "trading volume is rising with the price",
     "price is near the low of its 60-day range",
-    "trading volume is rising with the price",
-    "price is below its 50-day average"
+    "price is below its 50-day average",
+    "momentum is turning down"
    ]
   },
   {
-   "symbol": "LICN",
-   "score": 6.0,
-   "band": "Hold",
-   "why": [
-    "trading volume is rising with the price",
-    "it has been sold down recently",
-    "momentum is turning down",
-    "price is below its 50-day average"
-   ]
-  },
-  {
-   "symbol": "NGPL",
+   "symbol": "HLI",
    "score": 6.0,
    "band": "Hold",
    "why": [
@@ -283,41 +430,9 @@
    ]
   },
   {
-   "symbol": "NLG",
+   "symbol": "NRN",
    "score": 6.0,
    "band": "Watch",
-   "why": [
-    "price is near the low of its 60-day range",
-    "it has been sold down recently",
-    "price is below its 50-day average",
-    "momentum is turning down"
-   ]
-  },
-  {
-   "symbol": "SADBL",
-   "score": 6.0,
-   "band": "Watch",
-   "why": [
-    "price is near the low of its 60-day range",
-    "it has been sold down recently",
-    "price is below its 50-day average",
-    "momentum is turning down"
-   ]
-  },
-  {
-   "symbol": "SIPD",
-   "score": 6.0,
-   "band": "Watch",
-   "why": [
-    "momentum is turning up",
-    "price is near the low of its 60-day range",
-    "price is below its 50-day average"
-   ]
-  },
-  {
-   "symbol": "TVCL",
-   "score": 6.0,
-   "band": "Hold",
    "why": [
     "price is near the low of its 60-day range",
     "trading volume is rising with the price",
@@ -326,17 +441,39 @@
    ]
   },
   {
-   "symbol": "UMRH",
+   "symbol": "SANVI",
+   "score": 6.0,
+   "band": "Watch",
+   "why": [
+    "price is near the low of its 60-day range",
+    "trading volume is rising with the price",
+    "price is below its 50-day average"
+   ]
+  },
+  {
+   "symbol": "SCB",
    "score": 6.0,
    "band": "Watch",
    "why": [
     "price is near the low of its 60-day range",
     "it has been sold down recently",
-    "price is below its 50-day average"
+    "price is below its 50-day average",
+    "momentum is turning down"
    ]
   },
   {
-   "symbol": "API",
+   "symbol": "UMHL",
+   "score": 6.0,
+   "band": "Watch",
+   "why": [
+    "price is near the low of its 60-day range",
+    "it has been sold down recently",
+    "price is below its 50-day average",
+    "momentum is turning down"
+   ]
+  },
+  {
+   "symbol": "AKPL",
    "score": 5.9,
    "band": "Hold",
    "why": [
@@ -347,7 +484,7 @@
    ]
   },
   {
-   "symbol": "BUNGAL",
+   "symbol": "BNHC",
    "score": 5.9,
    "band": "Hold",
    "why": [
@@ -358,14 +495,23 @@
    ]
   },
   {
-   "symbol": "FMDBL",
+   "symbol": "CHDC",
    "score": 5.9,
    "band": "Hold",
    "why": [
     "price is near the low of its 60-day range",
     "it has been sold down recently",
-    "price is below its 50-day average",
-    "momentum is turning down"
+    "price is below its 50-day average"
+   ]
+  },
+  {
+   "symbol": "GCIL",
+   "score": 5.9,
+   "band": "Hold",
+   "why": [
+    "price is near the low of its 60-day range",
+    "it has been sold down recently",
+    "price is below its 50-day average"
    ]
   },
   {
@@ -375,17 +521,37 @@
    "why": [
     "price is near the low of its 60-day range",
     "it has been sold down recently",
-    "price is below its 50-day average",
-    "momentum is turning down"
+    "price is below its 50-day average"
    ]
   },
   {
-   "symbol": "HLI",
+   "symbol": "HEI",
    "score": 5.9,
    "band": "Hold",
    "why": [
     "price is near the low of its 60-day range",
     "it has been sold down recently",
+    "price is below its 50-day average"
+   ]
+  },
+  {
+   "symbol": "HHL",
+   "score": 5.9,
+   "band": "Hold",
+   "why": [
+    "trading volume is rising with the price",
+    "it has been sold down recently",
+    "momentum is turning down",
+    "price is below its 50-day average"
+   ]
+  },
+  {
+   "symbol": "ILBS",
+   "score": 5.9,
+   "band": "Hold",
+   "why": [
+    "price is near the low of its 60-day range",
+    "trading volume is rising with the price",
     "price is below its 50-day average",
     "momentum is turning down"
    ]
@@ -402,13 +568,14 @@
    ]
   },
   {
-   "symbol": "KDL",
+   "symbol": "MKHL",
    "score": 5.9,
    "band": "Hold",
    "why": [
     "price is near the low of its 60-day range",
-    "it has been sold down recently",
-    "price is below its 50-day average"
+    "trading volume is rising with the price",
+    "price is below its 50-day average",
+    "momentum is turning down"
    ]
   },
   {
@@ -423,7 +590,7 @@
    ]
   },
   {
-   "symbol": "NRIC",
+   "symbol": "NMLBBL",
    "score": 5.9,
    "band": "Hold",
    "why": [
@@ -433,29 +600,7 @@
    ]
   },
   {
-   "symbol": "NRN",
-   "score": 5.9,
-   "band": "Hold",
-   "why": [
-    "price is near the low of its 60-day range",
-    "trading volume is rising with the price",
-    "momentum is turning down",
-    "price is below its 50-day average"
-   ]
-  },
-  {
-   "symbol": "PFL",
-   "score": 5.9,
-   "band": "Hold",
-   "why": [
-    "price is near the low of its 60-day range",
-    "it has been sold down recently",
-    "price is below its 50-day average",
-    "momentum is turning down"
-   ]
-  },
-  {
-   "symbol": "PROFL",
+   "symbol": "RADHI",
    "score": 5.9,
    "band": "Hold",
    "why": [
@@ -471,49 +616,30 @@
    "band": "Hold",
    "why": [
     "price is near the low of its 60-day range",
-    "trading volume is rising with the price"
+    "trading volume is rising with the price",
+    "momentum is turning down"
    ]
   },
   {
-   "symbol": "SAGAR",
+   "symbol": "SSHL",
    "score": 5.9,
    "band": "Hold",
    "why": [
-    "price is near the low of its 60-day range",
+    "trading volume is rising with the price",
     "it has been sold down recently",
     "price is below its 50-day average",
     "momentum is turning down"
    ]
   },
   {
-   "symbol": "SICL",
+   "symbol": "TVCL",
    "score": 5.9,
    "band": "Hold",
    "why": [
     "price is near the low of its 60-day range",
-    "it has been sold down recently",
+    "trading volume is rising with the price",
     "price is below its 50-day average",
     "momentum is turning down"
-   ]
-  },
-  {
-   "symbol": "SMJC",
-   "score": 5.9,
-   "band": "Hold",
-   "why": [
-    "price is near the low of its 60-day range",
-    "it has been sold down recently",
-    "price is below its 50-day average"
-   ]
-  },
-  {
-   "symbol": "UAIL",
-   "score": 5.9,
-   "band": "Hold",
-   "why": [
-    "price is near the low of its 60-day range",
-    "volume is rising while the price falls",
-    "price is below its 50-day average"
    ]
   },
   {
@@ -521,41 +647,39 @@
    "score": 5.9,
    "band": "Hold",
    "why": [
-    "price is near the low of its 60-day range",
-    "it has been sold down recently",
-    "price is below its 50-day average",
-    "momentum is turning down"
+    "price is above its 50-day average",
+    "momentum is turning up",
+    "it has run up fast recently",
+    "volume is rising while the price falls"
    ]
   },
   {
-   "symbol": "AKJCL",
-   "score": 5.8,
+   "symbol": "VLBS",
+   "score": 5.9,
    "band": "Hold",
    "why": [
     "price is near the low of its 60-day range",
     "it has been sold down recently",
-    "price is below its 50-day average",
-    "momentum is turning down"
-   ]
-  },
-  {
-   "symbol": "AKPL",
-   "score": 5.8,
-   "band": "Hold",
-   "why": [
-    "price is near the low of its 60-day range",
-    "trading volume is rising with the price",
-    "momentum is turning down",
     "price is below its 50-day average"
    ]
   },
   {
-   "symbol": "BNHC",
-   "score": 5.8,
+   "symbol": "YMHL",
+   "score": 5.9,
    "band": "Hold",
    "why": [
     "price is near the low of its 60-day range",
     "it has been sold down recently",
+    "price is below its 50-day average"
+   ]
+  },
+  {
+   "symbol": "AHPC",
+   "score": 5.8,
+   "band": "Hold",
+   "why": [
+    "it has been sold down recently",
+    "trading volume is rising with the price",
     "price is below its 50-day average",
     "momentum is turning down"
    ]
@@ -571,48 +695,7 @@
    ]
   },
   {
-   "symbol": "GLH",
-   "score": 5.8,
-   "band": "Hold",
-   "why": [
-    "trading volume is rising with the price",
-    "it has been sold down recently",
-    "price is below its 50-day average",
-    "momentum is turning down"
-   ]
-  },
-  {
-   "symbol": "GUFL",
-   "score": 5.8,
-   "band": "Hold",
-   "why": [
-    "trading volume is rising with the price",
-    "price is near the low of its 60-day range"
-   ]
-  },
-  {
-   "symbol": "HDHPC",
-   "score": 5.8,
-   "band": "Hold",
-   "why": [
-    "trading volume is rising with the price",
-    "it has been sold down recently",
-    "price is below its 50-day average",
-    "momentum is turning down"
-   ]
-  },
-  {
-   "symbol": "HEI",
-   "score": 5.8,
-   "band": "Hold",
-   "why": [
-    "price is near the low of its 60-day range",
-    "it has been sold down recently",
-    "price is below its 50-day average"
-   ]
-  },
-  {
-   "symbol": "IGI",
+   "symbol": "CLI",
    "score": 5.8,
    "band": "Hold",
    "why": [
@@ -623,7 +706,40 @@
    ]
   },
   {
-   "symbol": "KBSH",
+   "symbol": "ENL",
+   "score": 5.8,
+   "band": "Hold",
+   "why": [
+    "price is near the low of its 60-day range",
+    "momentum is turning up",
+    "volume is rising while the price falls",
+    "it has run up fast recently"
+   ]
+  },
+  {
+   "symbol": "FMDBL",
+   "score": 5.8,
+   "band": "Hold",
+   "why": [
+    "price is near the low of its 60-day range",
+    "it has been sold down recently",
+    "price is below its 50-day average",
+    "momentum is turning down"
+   ]
+  },
+  {
+   "symbol": "GBLBS",
+   "score": 5.8,
+   "band": "Hold",
+   "why": [
+    "price is near the low of its 60-day range",
+    "it has been sold down recently",
+    "price is below its 50-day average",
+    "volume is rising while the price falls"
+   ]
+  },
+  {
+   "symbol": "GFCL",
    "score": 5.8,
    "band": "Hold",
    "why": [
@@ -633,38 +749,7 @@
    ]
   },
   {
-   "symbol": "MKCL",
-   "score": 5.8,
-   "band": "Hold",
-   "why": [
-    "trading volume is rising with the price",
-    "price is near the low of its 60-day range",
-    "price is below its 50-day average"
-   ]
-  },
-  {
-   "symbol": "MPFL",
-   "score": 5.8,
-   "band": "Hold",
-   "why": [
-    "price is near the low of its 60-day range",
-    "it has been sold down recently",
-    "price is below its 50-day average",
-    "momentum is turning down"
-   ]
-  },
-  {
-   "symbol": "NICLBSL",
-   "score": 5.8,
-   "band": "Hold",
-   "why": [
-    "price is near the low of its 60-day range",
-    "volume is rising while the price falls",
-    "price is below its 50-day average"
-   ]
-  },
-  {
-   "symbol": "NLICL",
+   "symbol": "HIDCL",
    "score": 5.8,
    "band": "Hold",
    "why": [
@@ -675,7 +760,36 @@
    ]
   },
   {
-   "symbol": "RADHI",
+   "symbol": "IGI",
+   "score": 5.8,
+   "band": "Hold",
+   "why": [
+    "price is near the low of its 60-day range",
+    "it has been sold down recently",
+    "price is below its 50-day average"
+   ]
+  },
+  {
+   "symbol": "KPCL",
+   "score": 5.8,
+   "band": "Hold",
+   "why": [
+    "price is near the low of its 60-day range",
+    "trading volume is rising with the price",
+    "momentum is turning down",
+    "price is below its 50-day average"
+   ]
+  },
+  {
+   "symbol": "NIL",
+   "score": 5.8,
+   "band": "Hold",
+   "why": [
+    "price is near the low of its 60-day range"
+   ]
+  },
+  {
+   "symbol": "NRM",
    "score": 5.8,
    "band": "Hold",
    "why": [
@@ -686,7 +800,7 @@
    ]
   },
   {
-   "symbol": "RLFL",
+   "symbol": "PURE",
    "score": 5.8,
    "band": "Hold",
    "why": [
@@ -697,14 +811,44 @@
    ]
   },
   {
-   "symbol": "SARBTM",
+   "symbol": "SINDU",
    "score": 5.8,
    "band": "Hold",
    "why": [
     "price is near the low of its 60-day range",
-    "it has been sold down recently",
+    "trading volume is rising with the price",
+    "price is below its 50-day average"
+   ]
+  },
+  {
+   "symbol": "SIPD",
+   "score": 5.8,
+   "band": "Hold",
+   "why": [
+    "momentum is turning up",
+    "price is near the low of its 60-day range",
     "price is below its 50-day average",
-    "momentum is turning down"
+    "volume is rising while the price falls"
+   ]
+  },
+  {
+   "symbol": "SJCL",
+   "score": 5.8,
+   "band": "Hold",
+   "why": [
+    "trading volume is rising with the price",
+    "momentum is turning down",
+    "price is below its 50-day average"
+   ]
+  },
+  {
+   "symbol": "SMJC",
+   "score": 5.8,
+   "band": "Hold",
+   "why": [
+    "price is near the low of its 60-day range",
+    "momentum is turning up",
+    "price is below its 50-day average"
    ]
   },
   {
@@ -718,47 +862,7 @@
    ]
   },
   {
-   "symbol": "SSHL",
-   "score": 5.8,
-   "band": "Hold",
-   "why": [
-    "it has been sold down recently",
-    "trading volume is rising with the price",
-    "price is below its 50-day average",
-    "momentum is turning down"
-   ]
-  },
-  {
-   "symbol": "TSHL",
-   "score": 5.8,
-   "band": "Hold",
-   "why": [
-    "price is near the low of its 60-day range",
-    "trading volume is rising with the price",
-    "price is below its 50-day average"
-   ]
-  },
-  {
-   "symbol": "UMHL",
-   "score": 5.8,
-   "band": "Hold",
-   "why": [
-    "price is near the low of its 60-day range",
-    "it has been sold down recently",
-    "price is below its 50-day average",
-    "momentum is turning down"
-   ]
-  },
-  {
-   "symbol": "UNL",
-   "score": 5.8,
-   "band": "Hold",
-   "why": [
-    "trading volume is rising with the price"
-   ]
-  },
-  {
-   "symbol": "YMHL",
+   "symbol": "SPL",
    "score": 5.8,
    "band": "Hold",
    "why": [
@@ -768,29 +872,48 @@
    ]
   },
   {
-   "symbol": "AHPC",
+   "symbol": "BUNGAL",
    "score": 5.7,
    "band": "Hold",
    "why": [
-    "trading volume is rising with the price",
-    "it has been sold down recently",
-    "price is below its 50-day average",
-    "momentum is turning down"
-   ]
-  },
-  {
-   "symbol": "CLI",
-   "score": 5.7,
-   "band": "Hold",
-   "why": [
-    "it has been sold down recently",
     "price is near the low of its 60-day range",
     "price is below its 50-day average",
     "momentum is turning down"
    ]
   },
   {
-   "symbol": "ENL",
+   "symbol": "CFCL",
+   "score": 5.7,
+   "band": "Hold",
+   "why": [
+    "price is above its 50-day average",
+    "trading volume is rising with the price",
+    "price is near the high of its 60-day range",
+    "it has run up fast recently"
+   ]
+  },
+  {
+   "symbol": "HIDCLP",
+   "score": 5.7,
+   "band": "Hold",
+   "why": [
+    "price is near the low of its 60-day range",
+    "it has been sold down recently",
+    "price is below its 50-day average",
+    "momentum is turning down"
+   ]
+  },
+  {
+   "symbol": "HIMSTAR",
+   "score": 5.7,
+   "band": "Hold",
+   "why": [
+    "trading volume is rising with the price",
+    "price is near the low of its 60-day range"
+   ]
+  },
+  {
+   "symbol": "NICLBSL",
    "score": 5.7,
    "band": "Hold",
    "why": [
@@ -801,82 +924,17 @@
    ]
   },
   {
-   "symbol": "GFCL",
-   "score": 5.7,
-   "band": "Hold",
-   "why": [
-    "price is near the low of its 60-day range",
-    "volume is rising while the price falls",
-    "price is below its 50-day average"
-   ]
-  },
-  {
-   "symbol": "HFIN",
-   "score": 5.7,
-   "band": "Hold",
-   "why": [
-    "it has been sold down recently",
-    "price is near the low of its 60-day range",
-    "price is below its 50-day average",
-    "momentum is turning down"
-   ]
-  },
-  {
-   "symbol": "HHL",
+   "symbol": "NLICL",
    "score": 5.7,
    "band": "Hold",
    "why": [
     "trading volume is rising with the price",
     "it has been sold down recently",
-    "momentum is turning down",
     "price is below its 50-day average"
    ]
   },
   {
-   "symbol": "HIDCL",
-   "score": 5.7,
-   "band": "Hold",
-   "why": [
-    "trading volume is rising with the price",
-    "it has been sold down recently",
-    "price is below its 50-day average",
-    "momentum is turning down"
-   ]
-  },
-  {
-   "symbol": "MEL",
-   "score": 5.7,
-   "band": "Hold",
-   "why": [
-    "trading volume is rising with the price",
-    "it has been sold down recently",
-    "price is below its 50-day average",
-    "momentum is turning down"
-   ]
-  },
-  {
-   "symbol": "NABBC",
-   "score": 5.7,
-   "band": "Hold",
-   "why": [
-    "price is near the low of its 60-day range",
-    "it has been sold down recently",
-    "price is below its 50-day average"
-   ]
-  },
-  {
-   "symbol": "PURE",
-   "score": 5.7,
-   "band": "Hold",
-   "why": [
-    "price is near the low of its 60-day range",
-    "it has been sold down recently",
-    "price is below its 50-day average",
-    "momentum is turning down"
-   ]
-  },
-  {
-   "symbol": "SALICO",
+   "symbol": "PFL",
    "score": 5.7,
    "band": "Hold",
    "why": [
@@ -887,22 +945,43 @@
    ]
   },
   {
-   "symbol": "SCB",
+   "symbol": "RLFL",
    "score": 5.7,
    "band": "Hold",
    "why": [
     "price is near the low of its 60-day range",
     "it has been sold down recently",
-    "momentum is turning down",
     "price is below its 50-day average"
    ]
   },
   {
-   "symbol": "SHIVM",
+   "symbol": "RSDC",
    "score": 5.7,
    "band": "Hold",
    "why": [
-    "trading volume is rising with the price",
+    "price is near the low of its 60-day range",
+    "it has been sold down recently",
+    "price is below its 50-day average",
+    "volume is rising while the price falls"
+   ]
+  },
+  {
+   "symbol": "SAIL",
+   "score": 5.7,
+   "band": "Hold",
+   "why": [
+    "price is near the low of its 60-day range",
+    "it has been sold down recently",
+    "price is below its 50-day average",
+    "momentum is turning down"
+   ]
+  },
+  {
+   "symbol": "SICL",
+   "score": 5.7,
+   "band": "Hold",
+   "why": [
+    "price is near the low of its 60-day range",
     "it has been sold down recently",
     "price is below its 50-day average",
     "momentum is turning down"
@@ -914,21 +993,13 @@
    "band": "Hold",
    "why": [
     "price is near the low of its 60-day range",
-    "price is below its 50-day average",
-    "volume is rising while the price falls"
+    "momentum is turning up",
+    "volume is rising while the price falls",
+    "price is below its 50-day average"
    ]
   },
   {
-   "symbol": "SJCL",
-   "score": 5.7,
-   "band": "Hold",
-   "why": [
-    "trading volume is rising with the price",
-    "price is near the high of its 60-day range"
-   ]
-  },
-  {
-   "symbol": "SKHEL",
+   "symbol": "SKHL",
    "score": 5.7,
    "band": "Hold",
    "why": [
@@ -950,24 +1021,13 @@
    ]
   },
   {
-   "symbol": "SPL",
+   "symbol": "UAIL",
    "score": 5.7,
    "band": "Hold",
    "why": [
     "price is near the low of its 60-day range",
-    "it has been sold down recently",
-    "price is below its 50-day average",
-    "momentum is turning down"
-   ]
-  },
-  {
-   "symbol": "SRLI",
-   "score": 5.7,
-   "band": "Hold",
-   "why": [
-    "trading volume is rising with the price",
-    "it has been sold down recently",
-    "momentum is turning down"
+    "momentum is turning up",
+    "volume is rising while the price falls"
    ]
   },
   {
@@ -976,9 +1036,7 @@
    "band": "Hold",
    "why": [
     "price is near the low of its 60-day range",
-    "it has been sold down recently",
-    "momentum is turning down",
-    "price is below its 50-day average"
+    "momentum is turning down"
    ]
   },
   {
@@ -993,46 +1051,45 @@
    ]
   },
   {
-   "symbol": "VLBS",
-   "score": 5.7,
+   "symbol": "ALICL",
+   "score": 5.6,
    "band": "Hold",
    "why": [
-    "price is near the low of its 60-day range",
     "it has been sold down recently",
+    "trading volume is rising with the price",
     "price is below its 50-day average"
    ]
   },
   {
-   "symbol": "BPCL",
+   "symbol": "BARUN",
    "score": 5.6,
    "band": "Hold",
    "why": [
-    "price is near the low of its 60-day range",
-    "it has been sold down recently",
-    "price is below its 50-day average",
-    "momentum is turning down"
-   ]
-  },
-  {
-   "symbol": "CFCL",
-   "score": 5.6,
-   "band": "Hold",
-   "why": [
-    "price is above its 50-day average",
     "trading volume is rising with the price",
-    "price is near the high of its 60-day range",
-    "it has run up fast recently"
+    "it has been sold down recently",
+    "momentum is turning down",
+    "price is near the high of its 60-day range"
    ]
   },
   {
-   "symbol": "CHDC",
+   "symbol": "BHL",
    "score": 5.6,
    "band": "Hold",
    "why": [
-    "price is near the low of its 60-day range",
+    "trading volume is rising with the price",
     "it has been sold down recently",
-    "price is below its 50-day average",
-    "volume is rising while the price falls"
+    "momentum is turning down",
+    "price is below its 50-day average"
+   ]
+  },
+  {
+   "symbol": "EHPL",
+   "score": 5.6,
+   "band": "Hold",
+   "why": [
+    "trading volume is rising with the price",
+    "it has been sold down recently",
+    "price is below its 50-day average"
    ]
   },
   {
@@ -1045,7 +1102,28 @@
    ]
   },
   {
-   "symbol": "HIDCLP",
+   "symbol": "HATHY",
+   "score": 5.6,
+   "band": "Hold",
+   "why": [
+    "momentum is turning up",
+    "price is above its 50-day average",
+    "it has run up fast recently"
+   ]
+  },
+  {
+   "symbol": "HRL",
+   "score": 5.6,
+   "band": "Hold",
+   "why": [
+    "it has been sold down recently",
+    "price is near the low of its 60-day range",
+    "price is below its 50-day average",
+    "momentum is turning down"
+   ]
+  },
+  {
+   "symbol": "IHL",
    "score": 5.6,
    "band": "Hold",
    "why": [
@@ -1056,7 +1134,7 @@
    ]
   },
   {
-   "symbol": "HIMSTAR",
+   "symbol": "KHPL",
    "score": 5.6,
    "band": "Hold",
    "why": [
@@ -1067,22 +1145,23 @@
    ]
   },
   {
-   "symbol": "ILBS",
+   "symbol": "MEL",
    "score": 5.6,
    "band": "Hold",
    "why": [
-    "price is near the low of its 60-day range",
     "trading volume is rising with the price",
-    "momentum is turning down",
-    "price is below its 50-day average"
+    "it has been sold down recently",
+    "price is below its 50-day average",
+    "momentum is turning down"
    ]
   },
   {
-   "symbol": "KPCL",
+   "symbol": "MLBL",
    "score": 5.6,
    "band": "Hold",
    "why": [
     "trading volume is rising with the price",
+    "it has been sold down recently",
     "momentum is turning down"
    ]
   },
@@ -1092,47 +1171,43 @@
    "band": "Hold",
    "why": [
     "momentum is turning up",
-    "price is above its 50-day average",
-    "price is near the high of its 60-day range",
-    "it has run up fast recently"
+    "price is near the high of its 60-day range"
    ]
   },
   {
-   "symbol": "MSHL",
-   "score": 5.6,
-   "band": "Hold",
-   "why": []
-  },
-  {
-   "symbol": "NFS",
+   "symbol": "MNBBL",
    "score": 5.6,
    "band": "Hold",
    "why": [
+    "it has been sold down recently",
     "price is near the low of its 60-day range",
+    "momentum is turning down",
     "price is below its 50-day average"
    ]
   },
   {
-   "symbol": "NMLBBL",
+   "symbol": "MPFL",
    "score": 5.6,
    "band": "Hold",
    "why": [
     "price is near the low of its 60-day range",
     "momentum is turning up",
-    "price is below its 50-day average"
-   ]
-  },
-  {
-   "symbol": "PRIN",
-   "score": 5.6,
-   "band": "Hold",
-   "why": [
-    "price is near the low of its 60-day range",
+    "price is below its 50-day average",
     "volume is rising while the price falls"
    ]
   },
   {
-   "symbol": "RLEL",
+   "symbol": "NMIC",
+   "score": 5.6,
+   "band": "Hold",
+   "why": [
+    "price is near the low of its 60-day range",
+    "it has been sold down recently",
+    "price is below its 50-day average"
+   ]
+  },
+  {
+   "symbol": "NYADI",
    "score": 5.6,
    "band": "Hold",
    "why": [
@@ -1143,11 +1218,24 @@
    ]
   },
   {
-   "symbol": "RURU",
+   "symbol": "PPL",
    "score": 5.6,
    "band": "Hold",
    "why": [
-    "trading volume is rising with the price"
+    "trading volume is rising with the price",
+    "it has been sold down recently",
+    "price is below its 50-day average"
+   ]
+  },
+  {
+   "symbol": "PROFL",
+   "score": 5.6,
+   "band": "Hold",
+   "why": [
+    "price is near the low of its 60-day range",
+    "it has been sold down recently",
+    "price is below its 50-day average",
+    "volume is rising while the price falls"
    ]
   },
   {
@@ -1162,7 +1250,18 @@
    ]
   },
   {
-   "symbol": "SAIL",
+   "symbol": "SBL",
+   "score": 5.6,
+   "band": "Hold",
+   "why": [
+    "trading volume is rising with the price",
+    "price is above its 50-day average",
+    "price is near the high of its 60-day range",
+    "momentum is turning down"
+   ]
+  },
+  {
+   "symbol": "SMATA",
    "score": 5.6,
    "band": "Hold",
    "why": [
@@ -1173,77 +1272,79 @@
    ]
   },
   {
-   "symbol": "SKBBL",
+   "symbol": "TAMOR",
    "score": 5.6,
    "band": "Hold",
    "why": [
-    "price is near the low of its 60-day range",
-    "it has been sold down recently",
-    "volume is rising while the price falls",
-    "price is below its 50-day average"
-   ]
-  },
-  {
-   "symbol": "TPKHL",
-   "score": 5.6,
-   "band": "Hold",
-   "why": [
-    "price is near the low of its 60-day range",
-    "it has been sold down recently",
-    "price is below its 50-day average",
+    "trading volume is rising with the price",
+    "price is above its 50-day average",
+    "price is near the high of its 60-day range",
     "momentum is turning down"
    ]
   },
   {
-   "symbol": "ADBL",
+   "symbol": "ANLB",
    "score": 5.5,
    "band": "Hold",
    "why": [
-    "price is above its 50-day average",
+    "price is near the low of its 60-day range",
+    "it has been sold down recently",
+    "price is below its 50-day average",
+    "volume is rising while the price falls"
+   ]
+  },
+  {
+   "symbol": "AVYAN",
+   "score": 5.5,
+   "band": "Hold",
+   "why": [
+    "price is near the low of its 60-day range",
+    "it has been sold down recently",
+    "price is below its 50-day average",
+    "volume is rising while the price falls"
+   ]
+  },
+  {
+   "symbol": "BEDC",
+   "score": 5.5,
+   "band": "Hold",
+   "why": [
+    "price is near the low of its 60-day range",
+    "it has been sold down recently",
+    "price is below its 50-day average",
+    "momentum is turning down"
+   ]
+  },
+  {
+   "symbol": "BJHL",
+   "score": 5.5,
+   "band": "Hold",
+   "why": [
+    "price is near the low of its 60-day range",
+    "it has been sold down recently",
+    "price is below its 50-day average",
+    "momentum is turning down"
+   ]
+  },
+  {
+   "symbol": "EBL",
+   "score": 5.5,
+   "band": "Hold",
+   "why": [
     "trading volume is rising with the price",
     "price is near the high of its 60-day range",
     "it has run up fast recently"
    ]
   },
   {
-   "symbol": "ALICL",
-   "score": 5.5,
-   "band": "Hold",
-   "why": [
-    "trading volume is rising with the price",
-    "price is near the high of its 60-day range"
-   ]
-  },
-  {
-   "symbol": "APHL",
+   "symbol": "EDBL",
    "score": 5.5,
    "band": "Hold",
    "why": [
     "price is near the low of its 60-day range",
     "it has been sold down recently",
-    "price is below its 50-day average",
-    "momentum is turning down"
-   ]
-  },
-  {
-   "symbol": "CIT",
-   "score": 5.5,
-   "band": "Hold",
-   "why": [
-    "it has been sold down recently",
-    "trading volume is rising with the price",
-    "price is near the high of its 60-day range"
-   ]
-  },
-  {
-   "symbol": "CKHL",
-   "score": 5.5,
-   "band": "Hold",
-   "why": [
-    "momentum is turning up",
-    "price is near the low of its 60-day range",
-    "price is below its 50-day average",
-    "volume is rising while the price falls"
+    "volume is rising while the price falls",
+    "price is below its 50-day average"
    ]
   },
   {
@@ -1258,46 +1359,54 @@
    ]
   },
   {
-   "symbol": "GBIME",
+   "symbol": "GUFL",
    "score": 5.5,
    "band": "Hold",
    "why": [
-    "price is above its 50-day average",
+    "momentum is turning up"
+   ]
+  },
+  {
+   "symbol": "GVL",
+   "score": 5.5,
+   "band": "Hold",
+   "why": [
     "trading volume is rising with the price",
-    "price is near the high of its 60-day range",
-    "it has run up fast recently"
-   ]
-  },
-  {
-   "symbol": "GILB",
-   "score": 5.5,
-   "band": "Hold",
-   "why": [
-    "price is near the low of its 60-day range",
     "it has been sold down recently",
-    "volume is rising while the price falls",
-    "price is below its 50-day average"
+    "momentum is turning down"
    ]
   },
   {
-   "symbol": "IHL",
+   "symbol": "HFIN",
    "score": 5.5,
    "band": "Hold",
    "why": [
     "price is near the low of its 60-day range",
     "it has been sold down recently",
     "price is below its 50-day average",
-    "momentum is turning down"
+    "volume is rising while the price falls"
    ]
   },
   {
-   "symbol": "ILI",
+   "symbol": "KMCDB",
    "score": 5.5,
    "band": "Hold",
    "why": [
+    "price is near the low of its 60-day range",
     "it has been sold down recently",
-    "momentum is turning down",
-    "price is below its 50-day average"
+    "price is below its 50-day average",
+    "volume is rising while the price falls"
+   ]
+  },
+  {
+   "symbol": "KSBBL",
+   "score": 5.5,
+   "band": "Hold",
+   "why": [
+    "trading volume is rising with the price",
+    "price is above its 50-day average",
+    "price is near the high of its 60-day range",
+    "momentum is turning down"
    ]
   },
   {
@@ -1308,82 +1417,52 @@
     "trading volume is rising with the price",
     "it has been sold down recently",
     "momentum is turning down",
-    "price is near the high of its 60-day range"
-   ]
-  },
-  {
-   "symbol": "NLIC",
-   "score": 5.5,
-   "band": "Hold",
-   "why": [
-    "it has been sold down recently",
-    "momentum is turning down",
     "price is below its 50-day average"
    ]
   },
   {
-   "symbol": "NYADI",
-   "score": 5.5,
-   "band": "Hold",
-   "why": [
-    "price is near the low of its 60-day range",
-    "it has been sold down recently",
-    "price is below its 50-day average",
-    "momentum is turning down"
-   ]
-  },
-  {
-   "symbol": "PPL",
-   "score": 5.5,
-   "band": "Hold",
-   "why": [
-    "it has been sold down recently",
-    "price is below its 50-day average"
-   ]
-  },
-  {
-   "symbol": "RNLI",
-   "score": 5.5,
-   "band": "Hold",
-   "why": [
-    "trading volume is rising with the price",
-    "price is near the high of its 60-day range"
-   ]
-  },
-  {
-   "symbol": "RSDC",
-   "score": 5.5,
-   "band": "Hold",
-   "why": [
-    "price is near the low of its 60-day range",
-    "it has been sold down recently",
-    "price is below its 50-day average",
-    "volume is rising while the price falls"
-   ]
-  },
-  {
-   "symbol": "SBL",
+   "symbol": "PRIN",
    "score": 5.5,
    "band": "Hold",
    "why": [
     "trading volume is rising with the price",
     "price is above its 50-day average",
-    "price is near the high of its 60-day range",
-    "momentum is turning down"
+    "price is near the high of its 60-day range"
    ]
   },
   {
-   "symbol": "SIKLES",
+   "symbol": "PRVU",
    "score": 5.5,
    "band": "Hold",
    "why": [
     "it has been sold down recently",
     "trading volume is rising with the price",
+    "momentum is turning down",
+    "price is below its 50-day average"
+   ]
+  },
+  {
+   "symbol": "RAWA",
+   "score": 5.5,
+   "band": "Hold",
+   "why": [
+    "trading volume is rising with the price",
     "momentum is turning down"
    ]
   },
   {
-   "symbol": "SINDU",
+   "symbol": "RFPL",
+   "score": 5.5,
+   "band": "Hold",
+   "why": [
+    "price is above its 50-day average",
+    "trading volume is rising with the price",
+    "price is near the high of its 60-day range",
+    "momentum is turning down"
+   ]
+  },
+  {
+   "symbol": "SKHEL",
    "score": 5.5,
    "band": "Hold",
    "why": [
@@ -1394,45 +1473,52 @@
    ]
   },
   {
-   "symbol": "SMATA",
+   "symbol": "SMHL",
    "score": 5.5,
    "band": "Hold",
    "why": [
-    "price is near the low of its 60-day range",
     "it has been sold down recently",
-    "price is below its 50-day average",
+    "price is near the low of its 60-day range",
     "momentum is turning down"
    ]
   },
   {
-   "symbol": "SPHL",
+   "symbol": "SWMF",
    "score": 5.5,
    "band": "Hold",
    "why": [
-    "price is near the low of its 60-day range",
-    "it has been sold down recently",
-    "price is below its 50-day average",
-    "momentum is turning down"
-   ]
-  },
-  {
-   "symbol": "SWBBL",
-   "score": 5.5,
-   "band": "Hold",
-   "why": [
-    "trading volume is rising with the price",
     "price is near the high of its 60-day range"
    ]
   },
   {
-   "symbol": "TAMOR",
+   "symbol": "TPKHL",
    "score": 5.5,
    "band": "Hold",
    "why": [
-    "trading volume is rising with the price",
+    "price is near the low of its 60-day range",
+    "it has been sold down recently",
+    "price is below its 50-day average"
+   ]
+  },
+  {
+   "symbol": "TTL",
+   "score": 5.5,
+   "band": "Hold",
+   "why": [
+    "price is near the low of its 60-day range",
+    "it has been sold down recently",
+    "price is below its 50-day average"
+   ]
+  },
+  {
+   "symbol": "UNHPL",
+   "score": 5.5,
+   "band": "Hold",
+   "why": [
     "price is above its 50-day average",
+    "momentum is turning up",
     "price is near the high of its 60-day range",
-    "momentum is turning down"
+    "it has run up fast recently"
    ]
   },
   {
@@ -1447,44 +1533,24 @@
    ]
   },
   {
-   "symbol": "AVYAN",
+   "symbol": "APHL",
    "score": 5.4,
    "band": "Hold",
    "why": [
     "price is near the low of its 60-day range",
-    "price is below its 50-day average",
-    "volume is rising while the price falls"
-   ]
-  },
-  {
-   "symbol": "BARUN",
-   "score": 5.4,
-   "band": "Hold",
-   "why": [
-    "trading volume is rising with the price",
     "it has been sold down recently",
-    "price is near the high of its 60-day range",
+    "price is below its 50-day average",
     "momentum is turning down"
    ]
   },
   {
-   "symbol": "BEDC",
+   "symbol": "BANDIPUR",
    "score": 5.4,
    "band": "Hold",
    "why": [
+    "price is near the low of its 60-day range",
     "it has been sold down recently",
-    "trading volume is rising with the price",
-    "momentum is turning down",
-    "price is below its 50-day average"
-   ]
-  },
-  {
-   "symbol": "BGWT",
-   "score": 5.4,
-   "band": "Hold",
-   "why": [
-    "price is above its 50-day average",
-    "price is near the high of its 60-day range",
+    "price is below its 50-day average",
     "momentum is turning down"
    ]
   },
@@ -1500,50 +1566,40 @@
    ]
   },
   {
-   "symbol": "EBL",
-   "score": 5.4,
-   "band": "Hold",
-   "why": [
-    "trading volume is rising with the price",
-    "price is above its 50-day average",
-    "price is near the high of its 60-day range"
-   ]
-  },
-  {
-   "symbol": "HRL",
+   "symbol": "CIT",
    "score": 5.4,
    "band": "Hold",
    "why": [
     "it has been sold down recently",
-    "price is near the low of its 60-day range",
-    "price is below its 50-day average",
-    "volume is rising while the price falls"
+    "price is near the high of its 60-day range"
    ]
   },
   {
    "symbol": "ICFC",
    "score": 5.4,
    "band": "Hold",
-   "why": []
-  },
-  {
-   "symbol": "KSBBL",
-   "score": 5.4,
-   "band": "Hold",
    "why": [
-    "trading volume is rising with the price",
-    "price is above its 50-day average",
-    "price is near the high of its 60-day range",
-    "momentum is turning down"
+    "price is near the high of its 60-day range"
    ]
   },
   {
-   "symbol": "MEN",
+   "symbol": "KBL",
    "score": 5.4,
    "band": "Hold",
    "why": [
     "trading volume is rising with the price",
+    "it has been sold down recently",
+    "momentum is turning down",
+    "price is near the high of its 60-day range"
+   ]
+  },
+  {
+   "symbol": "MAKAR",
+   "score": 5.4,
+   "band": "Hold",
+   "why": [
     "price is above its 50-day average",
+    "trading volume is rising with the price",
     "price is near the high of its 60-day range",
     "momentum is turning down"
    ]
@@ -1555,8 +1611,8 @@
    "why": [
     "price is near the low of its 60-day range",
     "it has been sold down recently",
-    "price is below its 50-day average",
-    "momentum is turning down"
+    "volume is rising while the price falls",
+    "price is below its 50-day average"
    ]
   },
   {
@@ -1571,74 +1627,21 @@
    ]
   },
   {
-   "symbol": "MKHL",
+   "symbol": "NLIC",
    "score": 5.4,
    "band": "Hold",
    "why": [
-    "price is near the low of its 60-day range",
     "it has been sold down recently",
-    "price is below its 50-day average",
-    "momentum is turning down"
-   ]
-  },
-  {
-   "symbol": "MLBBL",
-   "score": 5.4,
-   "band": "Hold",
-   "why": [
-    "momentum is turning up",
-    "volume is rising while the price falls",
-    "it has run up fast recently"
-   ]
-  },
-  {
-   "symbol": "MLBL",
-   "score": 5.4,
-   "band": "Hold",
-   "why": [
-    "momentum is turning down"
-   ]
-  },
-  {
-   "symbol": "NMIC",
-   "score": 5.4,
-   "band": "Hold",
-   "why": [
-    "price is near the low of its 60-day range",
-    "it has been sold down recently",
-    "price is below its 50-day average",
-    "momentum is turning down"
-   ]
-  },
-  {
-   "symbol": "NRM",
-   "score": 5.4,
-   "band": "Hold",
-   "why": [
-    "price is near the low of its 60-day range",
-    "it has been sold down recently",
-    "momentum is turning down",
     "price is below its 50-day average"
    ]
   },
   {
-   "symbol": "PRVU",
+   "symbol": "PMHPL",
    "score": 5.4,
    "band": "Hold",
    "why": [
     "it has been sold down recently",
     "momentum is turning down"
-   ]
-  },
-  {
-   "symbol": "RAWA",
-   "score": 5.4,
-   "band": "Hold",
-   "why": [
-    "price is near the low of its 60-day range",
-    "it has been sold down recently",
-    "momentum is turning down",
-    "volume is rising while the price falls"
    ]
   },
   {
@@ -1653,34 +1656,64 @@
    ]
   },
   {
-   "symbol": "SHINE",
+   "symbol": "RLEL",
    "score": 5.4,
    "band": "Hold",
    "why": [
-    "trading volume is rising with the price",
-    "price is near the high of its 60-day range"
-   ]
-  },
-  {
-   "symbol": "SLBBL",
-   "score": 5.4,
-   "band": "Hold",
-   "why": [
-    "trading volume is rising with the price",
+    "price is near the low of its 60-day range",
     "it has been sold down recently",
-    "momentum is turning down",
-    "price is near the high of its 60-day range"
+    "price is below its 50-day average",
+    "volume is rising while the price falls"
    ]
   },
   {
-   "symbol": "SONA",
+   "symbol": "SARBTM",
    "score": 5.4,
    "band": "Hold",
    "why": [
-    "trading volume is rising with the price",
+    "price is near the low of its 60-day range",
+    "it has been sold down recently",
+    "price is below its 50-day average",
+    "momentum is turning down"
+   ]
+  },
+  {
+   "symbol": "SBI",
+   "score": 5.4,
+   "band": "Hold",
+   "why": [
+    "price is above its 50-day average",
+    "price is near the high of its 60-day range",
+    "momentum is turning down"
+   ]
+  },
+  {
+   "symbol": "SIKLES",
+   "score": 5.4,
+   "band": "Hold",
+   "why": [
     "it has been sold down recently",
     "momentum is turning down",
     "price is below its 50-day average"
+   ]
+  },
+  {
+   "symbol": "SPC",
+   "score": 5.4,
+   "band": "Hold",
+   "why": [
+    "price is above its 50-day average",
+    "trading volume is rising with the price",
+    "price is near the high of its 60-day range",
+    "it has run up fast recently"
+   ]
+  },
+  {
+   "symbol": "SWBBL",
+   "score": 5.4,
+   "band": "Hold",
+   "why": [
+    "volume is rising while the price falls"
    ]
   },
   {
@@ -1695,21 +1728,10 @@
    ]
   },
   {
-   "symbol": "UNHPL",
+   "symbol": "ULHC",
    "score": 5.4,
    "band": "Hold",
    "why": [
-    "price is above its 50-day average",
-    "momentum is turning up",
-    "price is near the high of its 60-day range",
-    "it has run up fast recently"
-   ]
-  },
-  {
-   "symbol": "BANDIPUR",
-   "score": 5.3,
-   "band": "Hold",
-   "why": [
     "price is near the low of its 60-day range",
     "it has been sold down recently",
     "price is below its 50-day average",
@@ -1717,34 +1739,14 @@
    ]
   },
   {
-   "symbol": "BHCL",
-   "score": 5.3,
+   "symbol": "UNL",
+   "score": 5.4,
    "band": "Hold",
    "why": [
+    "price is near the low of its 60-day range",
     "it has been sold down recently",
-    "momentum is turning down"
-   ]
-  },
-  {
-   "symbol": "BHL",
-   "score": 5.3,
-   "band": "Hold",
-   "why": [
-    "it has been sold down recently",
-    "trading volume is rising with the price",
-    "momentum is turning down",
+    "volume is rising while the price falls",
     "price is below its 50-day average"
-   ]
-  },
-  {
-   "symbol": "CORBL",
-   "score": 5.3,
-   "band": "Hold",
-   "why": [
-    "it has been sold down recently",
-    "price is near the low of its 60-day range",
-    "price is below its 50-day average",
-    "momentum is turning down"
    ]
   },
   {
@@ -1752,9 +1754,38 @@
    "score": 5.3,
    "band": "Hold",
    "why": [
-    "it has been sold down recently",
     "price is near the high of its 60-day range",
     "momentum is turning down"
+   ]
+  },
+  {
+   "symbol": "GHL",
+   "score": 5.3,
+   "band": "Hold",
+   "why": [
+    "trading volume is rising with the price",
+    "price is above its 50-day average",
+    "momentum is turning down",
+    "price is near the high of its 60-day range"
+   ]
+  },
+  {
+   "symbol": "HBL",
+   "score": 5.3,
+   "band": "Hold",
+   "why": [
+    "momentum is turning down"
+   ]
+  },
+  {
+   "symbol": "HDL",
+   "score": 5.3,
+   "band": "Hold",
+   "why": [
+    "it has been sold down recently",
+    "trading volume is rising with the price",
+    "momentum is turning down",
+    "price is below its 50-day average"
    ]
   },
   {
@@ -1767,27 +1798,35 @@
    ]
   },
   {
-   "symbol": "KBL",
+   "symbol": "NHDL",
    "score": 5.3,
    "band": "Hold",
    "why": [
-    "price is near the high of its 60-day range",
-    "momentum is turning down"
+    "price is above its 50-day average",
+    "price is near the high of its 60-day range"
    ]
   },
   {
-   "symbol": "KHPL",
+   "symbol": "NMFBS",
    "score": 5.3,
    "band": "Hold",
    "why": [
-    "price is near the low of its 60-day range",
     "it has been sold down recently",
     "price is below its 50-day average",
     "momentum is turning down"
    ]
   },
   {
-   "symbol": "KMCDB",
+   "symbol": "NUBL",
+   "score": 5.3,
+   "band": "Hold",
+   "why": [
+    "volume is rising while the price falls",
+    "price is near the high of its 60-day range"
+   ]
+  },
+  {
+   "symbol": "PCIL",
    "score": 5.3,
    "band": "Hold",
    "why": [
@@ -1798,76 +1837,11 @@
    ]
   },
   {
-   "symbol": "MABEL",
+   "symbol": "RURU",
    "score": 5.3,
    "band": "Hold",
    "why": [
-    "price is near the low of its 60-day range",
-    "it has been sold down recently",
-    "price is below its 50-day average",
-    "momentum is turning down"
-   ]
-  },
-  {
-   "symbol": "MANDU",
-   "score": 5.3,
-   "band": "Hold",
-   "why": [
-    "price is above its 50-day average",
-    "price is near the high of its 60-day range",
-    "momentum is turning down"
-   ]
-  },
-  {
-   "symbol": "MHCL",
-   "score": 5.3,
-   "band": "Hold",
-   "why": [
-    "it has been sold down recently",
-    "price is near the low of its 60-day range",
-    "momentum is turning down",
     "volume is rising while the price falls"
-   ]
-  },
-  {
-   "symbol": "NMB",
-   "score": 5.3,
-   "band": "Hold",
-   "why": [
-    "price is above its 50-day average",
-    "trading volume is rising with the price",
-    "price is near the high of its 60-day range",
-    "momentum is turning down"
-   ]
-  },
-  {
-   "symbol": "PMHPL",
-   "score": 5.3,
-   "band": "Hold",
-   "why": [
-    "it has been sold down recently",
-    "momentum is turning down",
-    "volume is rising while the price falls"
-   ]
-  },
-  {
-   "symbol": "PPCL",
-   "score": 5.3,
-   "band": "Hold",
-   "why": [
-    "price is above its 50-day average",
-    "momentum is turning down"
-   ]
-  },
-  {
-   "symbol": "RBCL",
-   "score": 5.3,
-   "band": "Hold",
-   "why": [
-    "price is above its 50-day average",
-    "trading volume is rising with the price",
-    "price is near the high of its 60-day range",
-    "it has run up fast recently"
    ]
   },
   {
@@ -1880,85 +1854,30 @@
    ]
   },
   {
-   "symbol": "SMHL",
+   "symbol": "SHL",
    "score": 5.3,
    "band": "Hold",
    "why": [
     "price is above its 50-day average",
-    "momentum is turning down",
-    "price is near the high of its 60-day range"
-   ]
-  },
-  {
-   "symbol": "SWMF",
-   "score": 5.3,
-   "band": "Hold",
-   "why": [
-    "price is near the high of its 60-day range"
-   ]
-  },
-  {
-   "symbol": "ULHC",
-   "score": 5.3,
-   "band": "Hold",
-   "why": [
-    "it has been sold down recently",
-    "price is near the low of its 60-day range",
-    "price is below its 50-day average",
-    "momentum is turning down"
-   ]
-  },
-  {
-   "symbol": "HBL",
-   "score": 5.2,
-   "band": "Hold",
-   "why": [
-    "momentum is turning down",
-    "volume is rising while the price falls"
-   ]
-  },
-  {
-   "symbol": "HDL",
-   "score": 5.2,
-   "band": "Hold",
-   "why": [
-    "it has been sold down recently",
     "trading volume is rising with the price",
     "price is near the high of its 60-day range",
-    "momentum is turning down"
+    "it has run up fast recently"
    ]
   },
   {
-   "symbol": "MNBBL",
-   "score": 5.2,
+   "symbol": "SNORL",
+   "score": 5.3,
    "band": "Hold",
    "why": [
-    "momentum is turning down",
+    "price is near the low of its 60-day range",
+    "momentum is turning up",
+    "price is below its 50-day average",
     "volume is rising while the price falls"
    ]
   },
   {
-   "symbol": "NBL",
-   "score": 5.2,
-   "band": "Hold",
-   "why": [
-    "price is above its 50-day average",
-    "price is near the high of its 60-day range",
-    "momentum is turning down"
-   ]
-  },
-  {
-   "symbol": "NUBL",
-   "score": 5.2,
-   "band": "Hold",
-   "why": [
-    "volume is rising while the price falls",
-    "price is near the high of its 60-day range"
-   ]
-  },
-  {
-   "symbol": "PCIL",
-   "score": 5.2,
+   "symbol": "SPHL",
+   "score": 5.3,
    "band": "Hold",
    "why": [
     "price is near the low of its 60-day range",
@@ -1968,17 +1887,56 @@
    ]
   },
   {
-   "symbol": "SANIMA",
+   "symbol": "USHEC",
+   "score": 5.3,
+   "band": "Hold",
+   "why": [
+    "price is above its 50-day average",
+    "trading volume is rising with the price",
+    "price is near the high of its 60-day range",
+    "it has run up fast recently"
+   ]
+  },
+  {
+   "symbol": "BGWT",
    "score": 5.2,
    "band": "Hold",
    "why": [
     "price is above its 50-day average",
-    "price is near the high of its 60-day range",
-    "momentum is turning down"
+    "price is near the high of its 60-day range"
    ]
   },
   {
-   "symbol": "SBI",
+   "symbol": "HPPL",
+   "score": 5.2,
+   "band": "Hold",
+   "why": [
+    "it has been sold down recently",
+    "momentum is turning down",
+    "price is near the high of its 60-day range"
+   ]
+  },
+  {
+   "symbol": "ILI",
+   "score": 5.2,
+   "band": "Hold",
+   "why": [
+    "price is near the high of its 60-day range",
+    "volume is rising while the price falls"
+   ]
+  },
+  {
+   "symbol": "MKHC",
+   "score": 5.2,
+   "band": "Hold",
+   "why": [
+    "it has been sold down recently",
+    "momentum is turning down",
+    "price is near the high of its 60-day range"
+   ]
+  },
+  {
+   "symbol": "MSHL",
    "score": 5.2,
    "band": "Hold",
    "why": [
@@ -1988,14 +1946,78 @@
    ]
   },
   {
-   "symbol": "TTL",
+   "symbol": "NIMBPO",
+   "score": 5.2,
+   "band": "Hold",
+   "why": [
+    "price is above its 50-day average",
+    "price is near the high of its 60-day range",
+    "it has run up fast recently"
+   ]
+  },
+  {
+   "symbol": "OMPL",
+   "score": 5.2,
+   "band": "Hold",
+   "why": [
+    "price is near the low of its 60-day range",
+    "it has been sold down recently",
+    "price is below its 50-day average"
+   ]
+  },
+  {
+   "symbol": "PPCL",
    "score": 5.2,
    "band": "Hold",
    "why": [
     "it has been sold down recently",
-    "price is near the low of its 60-day range",
-    "price is below its 50-day average",
+    "momentum is turning down",
+    "volume is rising while the price falls"
+   ]
+  },
+  {
+   "symbol": "SANIMA",
+   "score": 5.2,
+   "band": "Hold",
+   "why": [
+    "price is above its 50-day average",
+    "trading volume is rising with the price",
+    "price is near the high of its 60-day range",
     "momentum is turning down"
+   ]
+  },
+  {
+   "symbol": "SJLIC",
+   "score": 5.2,
+   "band": "Hold",
+   "why": [
+    "price is near the high of its 60-day range"
+   ]
+  },
+  {
+   "symbol": "SRLI",
+   "score": 5.2,
+   "band": "Hold",
+   "why": [
+    "volume is rising while the price falls"
+   ]
+  },
+  {
+   "symbol": "UHEWA",
+   "score": 5.2,
+   "band": "Hold",
+   "why": [
+    "volume is rising while the price falls"
+   ]
+  },
+  {
+   "symbol": "USLB",
+   "score": 5.2,
+   "band": "Hold",
+   "why": [
+    "price is near the low of its 60-day range",
+    "it has been sold down recently",
+    "price is below its 50-day average"
    ]
   },
   {
@@ -2009,7 +2031,7 @@
    ]
   },
   {
-   "symbol": "BJHL",
+   "symbol": "CORBL",
    "score": 5.1,
    "band": "Hold",
    "why": [
@@ -2034,9 +2056,9 @@
    "score": 5.1,
    "band": "Hold",
    "why": [
-    "it has been sold down recently",
-    "momentum is turning down",
-    "price is near the high of its 60-day range"
+    "price is above its 50-day average",
+    "price is near the high of its 60-day range",
+    "momentum is turning down"
    ]
   },
   {
@@ -2044,38 +2066,18 @@
    "score": 5.1,
    "band": "Hold",
    "why": [
-    "price is above its 50-day average",
     "price is near the high of its 60-day range",
     "momentum is turning down"
    ]
   },
   {
-   "symbol": "EHPL",
+   "symbol": "LBBL",
    "score": 5.1,
    "band": "Hold",
    "why": [
-    "volume is rising while the price falls",
+    "price is above its 50-day average",
+    "momentum is turning down",
     "price is near the high of its 60-day range"
-   ]
-  },
-  {
-   "symbol": "HPPL",
-   "score": 5.1,
-   "band": "Hold",
-   "why": [
-    "price is above its 50-day average",
-    "price is near the high of its 60-day range",
-    "momentum is turning down"
-   ]
-  },
-  {
-   "symbol": "HURJA",
-   "score": 5.1,
-   "band": "Hold",
-   "why": [
-    "price is above its 50-day average",
-    "price is near the high of its 60-day range",
-    "volume is rising while the price falls"
    ]
   },
   {
@@ -2089,14 +2091,66 @@
    ]
   },
   {
-   "symbol": "NABIL",
+   "symbol": "MABEL",
+   "score": 5.1,
+   "band": "Hold",
+   "why": [
+    "price is near the low of its 60-day range",
+    "it has been sold down recently",
+    "price is below its 50-day average",
+    "volume is rising while the price falls"
+   ]
+  },
+  {
+   "symbol": "MBJC",
+   "score": 5.1,
+   "band": "Hold",
+   "why": [
+    "price is above its 50-day average",
+    "price is near the high of its 60-day range",
+    "momentum is turning down"
+   ]
+  },
+  {
+   "symbol": "MHCL",
+   "score": 5.1,
+   "band": "Hold",
+   "why": [
+    "momentum is turning down",
+    "volume is rising while the price falls"
+   ]
+  },
+  {
+   "symbol": "NABBC",
+   "score": 5.1,
+   "band": "Hold",
+   "why": [
+    "price is near the low of its 60-day range",
+    "it has been sold down recently",
+    "price is below its 50-day average",
+    "momentum is turning down"
+   ]
+  },
+  {
+   "symbol": "NBL",
    "score": 5.1,
    "band": "Hold",
    "why": [
     "price is above its 50-day average",
     "trading volume is rising with the price",
     "price is near the high of its 60-day range",
-    "it has run up fast recently"
+    "momentum is turning down"
+   ]
+  },
+  {
+   "symbol": "NICA",
+   "score": 5.1,
+   "band": "Hold",
+   "why": [
+    "price is near the low of its 60-day range",
+    "it has been sold down recently",
+    "momentum is turning down",
+    "volume is rising while the price falls"
    ]
   },
   {
@@ -2110,22 +2164,13 @@
    ]
   },
   {
-   "symbol": "NMFBS",
+   "symbol": "PCBL",
    "score": 5.1,
    "band": "Hold",
    "why": [
+    "price is above its 50-day average",
     "price is near the high of its 60-day range",
     "momentum is turning down"
-   ]
-  },
-  {
-   "symbol": "NTC",
-   "score": 5.1,
-   "band": "Hold",
-   "why": [
-    "it has been sold down recently",
-    "volume is rising while the price falls",
-    "price is near the high of its 60-day range"
    ]
   },
   {
@@ -2139,6 +2184,15 @@
    ]
   },
   {
+   "symbol": "RNLI",
+   "score": 5.1,
+   "band": "Hold",
+   "why": [
+    "price is near the high of its 60-day range",
+    "volume is rising while the price falls"
+   ]
+  },
+  {
    "symbol": "SAHAS",
    "score": 5.1,
    "band": "Hold",
@@ -2149,14 +2203,13 @@
    ]
   },
   {
-   "symbol": "SKHL",
+   "symbol": "SGHC",
    "score": 5.1,
    "band": "Hold",
    "why": [
-    "price is near the low of its 60-day range",
-    "it has been sold down recently",
-    "price is below its 50-day average",
-    "momentum is turning down"
+    "price is above its 50-day average",
+    "momentum is turning down",
+    "price is near the high of its 60-day range"
    ]
   },
   {
@@ -2169,7 +2222,48 @@
    ]
   },
   {
-   "symbol": "BFC",
+   "symbol": "TPC",
+   "score": 5.1,
+   "band": "Hold",
+   "why": [
+    "it has been sold down recently",
+    "momentum is turning down",
+    "price is near the high of its 60-day range"
+   ]
+  },
+  {
+   "symbol": "BHCL",
+   "score": 5.0,
+   "band": "Hold",
+   "why": [
+    "price is above its 50-day average",
+    "price is near the high of its 60-day range",
+    "it has run up fast recently"
+   ]
+  },
+  {
+   "symbol": "GBIME",
+   "score": 5.0,
+   "band": "Hold",
+   "why": [
+    "price is above its 50-day average",
+    "price is near the high of its 60-day range",
+    "it has run up fast recently"
+   ]
+  },
+  {
+   "symbol": "GLH",
+   "score": 5.0,
+   "band": "Hold",
+   "why": [
+    "it has been sold down recently",
+    "price is near the low of its 60-day range",
+    "volume is rising while the price falls",
+    "price is below its 50-day average"
+   ]
+  },
+  {
+   "symbol": "HURJA",
    "score": 5.0,
    "band": "Hold",
    "why": [
@@ -2179,7 +2273,7 @@
    ]
   },
   {
-   "symbol": "GCIL",
+   "symbol": "JHAPA",
    "score": 5.0,
    "band": "Hold",
    "why": [
@@ -2190,33 +2284,13 @@
    ]
   },
   {
-   "symbol": "LBBL",
+   "symbol": "MANDU",
    "score": 5.0,
    "band": "Hold",
    "why": [
     "price is above its 50-day average",
     "price is near the high of its 60-day range",
     "momentum is turning down"
-   ]
-  },
-  {
-   "symbol": "MBJC",
-   "score": 5.0,
-   "band": "Hold",
-   "why": [
-    "price is above its 50-day average",
-    "price is near the high of its 60-day range",
-    "it has run up fast recently"
-   ]
-  },
-  {
-   "symbol": "MBL",
-   "score": 5.0,
-   "band": "Hold",
-   "why": [
-    "price is above its 50-day average",
-    "price is near the high of its 60-day range",
-    "it has run up fast recently"
    ]
   },
   {
@@ -2225,73 +2299,12 @@
    "band": "Hold",
    "why": [
     "price is above its 50-day average",
-    "price is near the high of its 60-day range",
-    "volume is rising while the price falls"
-   ]
-  },
-  {
-   "symbol": "MKHC",
-   "score": 5.0,
-   "band": "Hold",
-   "why": [
     "momentum is turning down",
-    "price is near the high of its 60-day range"
+    "volume is rising while the price falls"
    ]
   },
   {
-   "symbol": "NICA",
-   "score": 5.0,
-   "band": "Hold",
-   "why": [
-    "it has been sold down recently",
-    "price is near the low of its 60-day range",
-    "volume is rising while the price falls",
-    "momentum is turning down"
-   ]
-  },
-  {
-   "symbol": "OMPL",
-   "score": 5.0,
-   "band": "Hold",
-   "why": [
-    "it has been sold down recently",
-    "price is near the low of its 60-day range",
-    "price is below its 50-day average",
-    "momentum is turning down"
-   ]
-  },
-  {
-   "symbol": "PCBL",
-   "score": 5.0,
-   "band": "Hold",
-   "why": [
-    "price is above its 50-day average",
-    "price is near the high of its 60-day range",
-    "it has run up fast recently"
-   ]
-  },
-  {
-   "symbol": "SGHC",
-   "score": 5.0,
-   "band": "Hold",
-   "why": [
-    "price is above its 50-day average",
-    "volume is rising while the price falls",
-    "price is near the high of its 60-day range"
-   ]
-  },
-  {
-   "symbol": "SJLIC",
-   "score": 5.0,
-   "band": "Hold",
-   "why": [
-    "price is above its 50-day average",
-    "price is near the high of its 60-day range",
-    "it has run up fast recently"
-   ]
-  },
-  {
-   "symbol": "SMH",
+   "symbol": "NMB",
    "score": 5.0,
    "band": "Hold",
    "why": [
@@ -2301,13 +2314,22 @@
    ]
   },
   {
-   "symbol": "SPC",
+   "symbol": "SLBBL",
    "score": 5.0,
    "band": "Hold",
    "why": [
-    "price is above its 50-day average",
     "price is near the high of its 60-day range",
     "volume is rising while the price falls"
+   ]
+  },
+  {
+   "symbol": "SONA",
+   "score": 5.0,
+   "band": "Hold",
+   "why": [
+    "it has been sold down recently",
+    "volume is rising while the price falls",
+    "momentum is turning down"
    ]
   },
   {
@@ -2321,18 +2343,8 @@
    ]
   },
   {
-   "symbol": "TPC",
-   "score": 5.0,
-   "band": "Hold",
-   "why": [
-    "it has been sold down recently",
-    "momentum is turning down",
-    "volume is rising while the price falls"
-   ]
-  },
-  {
-   "symbol": "USHEC",
-   "score": 5.0,
+   "symbol": "ADBL",
+   "score": 4.9,
    "band": "Hold",
    "why": [
     "price is above its 50-day average",
@@ -2341,44 +2353,52 @@
    ]
   },
   {
-   "symbol": "USLB",
-   "score": 5.0,
-   "band": "Hold",
-   "why": [
-    "price is near the low of its 60-day range",
-    "it has been sold down recently",
-    "price is below its 50-day average",
-    "momentum is turning down"
-   ]
-  },
-  {
-   "symbol": "GVL",
+   "symbol": "BFC",
    "score": 4.9,
    "band": "Hold",
    "why": [
-    "momentum is turning down",
-    "volume is rising while the price falls"
+    "price is above its 50-day average",
+    "volume is rising while the price falls",
+    "price is near the high of its 60-day range"
    ]
   },
   {
-   "symbol": "JHAPA",
+   "symbol": "CBBL",
    "score": 4.9,
    "band": "Hold",
    "why": [
-    "it has been sold down recently",
-    "price is near the low of its 60-day range",
-    "price is below its 50-day average",
-    "momentum is turning down"
+    "price is above its 50-day average",
+    "price is near the high of its 60-day range"
    ]
   },
   {
-   "symbol": "NHDL",
+   "symbol": "MBL",
    "score": 4.9,
    "band": "Hold",
    "why": [
     "price is above its 50-day average",
     "price is near the high of its 60-day range",
     "it has run up fast recently"
+   ]
+  },
+  {
+   "symbol": "MEN",
+   "score": 4.9,
+   "band": "Hold",
+   "why": [
+    "price is above its 50-day average",
+    "price is near the high of its 60-day range",
+    "volume is rising while the price falls"
+   ]
+  },
+  {
+   "symbol": "NTC",
+   "score": 4.9,
+   "band": "Hold",
+   "why": [
+    "price is above its 50-day average",
+    "price is near the high of its 60-day range",
+    "volume is rising while the price falls"
    ]
   },
   {
@@ -2388,11 +2408,21 @@
    "why": [
     "price is above its 50-day average",
     "price is near the high of its 60-day range",
-    "it has run up fast recently"
+    "volume is rising while the price falls"
    ]
   },
   {
-   "symbol": "SNORL",
+   "symbol": "SMH",
+   "score": 4.9,
+   "band": "Hold",
+   "why": [
+    "price is above its 50-day average",
+    "momentum is turning down",
+    "price is near the high of its 60-day range"
+   ]
+  },
+  {
+   "symbol": "SOPL",
    "score": 4.9,
    "band": "Hold",
    "why": [
@@ -2403,23 +2433,14 @@
    ]
   },
   {
-   "symbol": "CBBL",
+   "symbol": "CYCL",
    "score": 4.8,
    "band": "Hold",
    "why": [
-    "price is above its 50-day average",
-    "price is near the high of its 60-day range",
+    "price is near the low of its 60-day range",
+    "it has been sold down recently",
+    "price is below its 50-day average",
     "volume is rising while the price falls"
-   ]
-  },
-  {
-   "symbol": "GHL",
-   "score": 4.8,
-   "band": "Hold",
-   "why": [
-    "price is above its 50-day average",
-    "momentum is turning down",
-    "price is near the high of its 60-day range"
    ]
   },
   {
@@ -2433,7 +2454,7 @@
    ]
   },
   {
-   "symbol": "NWCL",
+   "symbol": "MKCL",
    "score": 4.8,
    "band": "Hold",
    "why": [
@@ -2444,24 +2465,22 @@
    ]
   },
   {
-   "symbol": "PMLI",
-   "score": 4.8,
-   "band": "Hold",
-   "why": [
-    "price is near the low of its 60-day range",
-    "it has been sold down recently",
-    "price is below its 50-day average",
-    "volume is rising while the price falls"
-   ]
-  },
-  {
-   "symbol": "RFPL",
+   "symbol": "NABIL",
    "score": 4.8,
    "band": "Hold",
    "why": [
     "price is above its 50-day average",
+    "price is near the high of its 60-day range",
+    "it has run up fast recently"
+   ]
+  },
+  {
+   "symbol": "SHINE",
+   "score": 4.8,
+   "band": "Hold",
+   "why": [
     "volume is rising while the price falls",
-    "momentum is turning down"
+    "price is near the high of its 60-day range"
    ]
   },
   {
@@ -2476,49 +2495,8 @@
    ]
   },
   {
-   "symbol": "MAKAR",
+   "symbol": "NWCL",
    "score": 4.7,
-   "band": "Hold",
-   "why": [
-    "price is above its 50-day average",
-    "price is near the high of its 60-day range",
-    "volume is rising while the price falls"
-   ]
-  },
-  {
-   "symbol": "TRH",
-   "score": 4.7,
-   "band": "Hold",
-   "why": [
-    "price is above its 50-day average",
-    "price is near the high of its 60-day range",
-    "volume is rising while the price falls"
-   ]
-  },
-  {
-   "symbol": "CYCL",
-   "score": 4.6,
-   "band": "Hold",
-   "why": [
-    "price is near the low of its 60-day range",
-    "it has been sold down recently",
-    "price is below its 50-day average",
-    "volume is rising while the price falls"
-   ]
-  },
-  {
-   "symbol": "SHL",
-   "score": 4.6,
-   "band": "Hold",
-   "why": [
-    "price is above its 50-day average",
-    "price is near the high of its 60-day range",
-    "volume is rising while the price falls"
-   ]
-  },
-  {
-   "symbol": "SOPL",
-   "score": 4.6,
    "band": "Hold",
    "why": [
     "price is near the low of its 60-day range",
@@ -2530,1319 +2508,1325 @@
   {
    "symbol": "CREST",
    "score": 4.5,
-   "band": "Reduce",
+   "band": "Hold",
    "why": [
     "it has been sold down recently",
     "price is near the low of its 60-day range",
     "price is below its 50-day average",
     "momentum is turning down"
    ]
+  },
+  {
+   "symbol": "TRH",
+   "score": 4.5,
+   "band": "Hold",
+   "why": [
+    "price is above its 50-day average",
+    "volume is rising while the price falls",
+    "price is near the high of its 60-day range"
+   ]
   }
  ],
  "prices": {
   "ACLBSL": {
-   "close": 730.0,
-   "change_pct": -0.54
+   "close": 724.0,
+   "change_pct": -0.55
   },
   "ADBL": {
-   "close": 364.9,
-   "change_pct": 1.93
+   "close": 360.1,
+   "change_pct": -1.26
   },
   "AHL": {
-   "close": 392.1,
-   "change_pct": -0.48
+   "close": 396.0,
+   "change_pct": 0.0
   },
   "AHPC": {
-   "close": 250.0,
-   "change_pct": -0.68
+   "close": 247.0,
+   "change_pct": -1.0
   },
   "AKJCL": {
-   "close": 316.7,
-   "change_pct": 0.99
+   "close": 312.0,
+   "change_pct": -0.61
   },
   "AKPL": {
-   "close": 247.6,
-   "change_pct": 0.65
+   "close": 245.1,
+   "change_pct": -1.17
   },
   "ALBSL": {
-   "close": 1072.0,
-   "change_pct": 0.66
+   "close": 1048.9,
+   "change_pct": -0.77
   },
   "ALICL": {
-   "close": 419.0,
-   "change_pct": -0.24
+   "close": 414.6,
+   "change_pct": -0.58
   },
   "ANLB": {
-   "close": 4400.0,
-   "change_pct": -0.43
+   "close": 4496.0,
+   "change_pct": 0.02
   },
   "APHL": {
-   "close": 528.9,
-   "change_pct": 0.74
+   "close": 530.0,
+   "change_pct": 1.53
   },
   "API": {
-   "close": 314.2,
-   "change_pct": -0.41
+   "close": 314.0,
+   "change_pct": -0.29
   },
   "AVYAN": {
-   "close": 968.0,
-   "change_pct": -3.1
+   "close": 941.0,
+   "change_pct": -1.47
   },
   "BANDIPUR": {
-   "close": 461.0,
-   "change_pct": -2.33
+   "close": 463.9,
+   "change_pct": 1.07
   },
   "BARUN": {
-   "close": 318.1,
-   "change_pct": -0.59
+   "close": 315.0,
+   "change_pct": -1.25
   },
   "BBC": {
    "close": 3700.0,
-   "change_pct": -1.23
+   "change_pct": -0.13
   },
   "BEDC": {
-   "close": 297.5,
-   "change_pct": 1.19
+   "close": 290.0,
+   "change_pct": -1.02
   },
   "BFC": {
-   "close": 496.0,
-   "change_pct": 1.22
+   "close": 484.0,
+   "change_pct": -1.18
   },
   "BGWT": {
-   "close": 516.0,
-   "change_pct": 0.19
+   "close": 465.0,
+   "change_pct": -0.61
   },
   "BHCL": {
-   "close": 526.4,
-   "change_pct": -0.68
+   "close": 558.6,
+   "change_pct": 2.87
   },
   "BHDC": {
-   "close": 428.0,
-   "change_pct": -0.88
+   "close": 428.1,
+   "change_pct": -0.21
   },
   "BHL": {
-   "close": 216.0,
-   "change_pct": 1.03
+   "close": 214.6,
+   "change_pct": -0.28
   },
   "BHPL": {
-   "close": 415.0,
-   "change_pct": 1.94
+   "close": 410.1,
+   "change_pct": -1.39
   },
   "BJHL": {
-   "close": 478.0,
-   "change_pct": 0.63
+   "close": 479.4,
+   "change_pct": 0.1
   },
   "BNHC": {
-   "close": 255.0,
-   "change_pct": 0.0
+   "close": 254.0,
+   "change_pct": -2.27
   },
   "BNT": {
-   "close": 12000.0,
-   "change_pct": -1.64
+   "close": 12620.0,
+   "change_pct": 3.44
   },
   "BPCL": {
-   "close": 667.0,
-   "change_pct": 1.06
+   "close": 658.0,
+   "change_pct": -1.04
   },
   "BUNGAL": {
-   "close": 458.0,
-   "change_pct": 0.39
+   "close": 468.9,
+   "change_pct": 3.28
   },
   "C30MF": {
-   "close": 9.11,
-   "change_pct": -3.09
+   "close": 9.2,
+   "change_pct": -2.13
   },
   "CBBL": {
-   "close": 881.0,
-   "change_pct": -0.46
+   "close": 880.0,
+   "change_pct": 0.0
   },
   "CBLD88": {
-   "close": 1227.0,
-   "change_pct": -1.1
+   "close": 1237.0,
+   "change_pct": 0.57
   },
   "CFCL": {
-   "close": 577.0,
-   "change_pct": 1.05
+   "close": 572.1,
+   "change_pct": -2.21
   },
   "CGH": {
-   "close": 700.1,
-   "change_pct": 0.29
-  },
-  "CHCL": {
-   "close": 329.0,
-   "change_pct": 0.0
-  },
-  "CHDC": {
-   "close": 2202.8,
+   "close": 700.0,
    "change_pct": 0.13
   },
+  "CHCL": {
+   "close": 329.8,
+   "change_pct": 0.03
+  },
+  "CHDC": {
+   "close": 2194.0,
+   "change_pct": 0.18
+  },
   "CHL": {
-   "close": 246.3,
-   "change_pct": -1.0
-  },
-  "CIT": {
-   "close": 1703.1,
-   "change_pct": -0.07
-  },
-  "CITY": {
-   "close": 307.6,
-   "change_pct": 0.2
-  },
-  "CIZBD90": {
-   "close": 1307.0,
+   "close": 247.0,
    "change_pct": 0.0
   },
+  "CIT": {
+   "close": 1704.9,
+   "change_pct": 0.05
+  },
+  "CITY": {
+   "close": 308.9,
+   "change_pct": -0.99
+  },
+  "CIZBD90": {
+   "close": 1322.0,
+   "change_pct": 1.15
+  },
   "CKHL": {
-   "close": 395.3,
-   "change_pct": -0.38
+   "close": 399.8,
+   "change_pct": 0.71
   },
   "CLI": {
-   "close": 424.0,
-   "change_pct": 0.55
+   "close": 423.0,
+   "change_pct": 0.0
   },
   "CORBL": {
-   "close": 605.1,
-   "change_pct": -1.61
+   "close": 614.0,
+   "change_pct": 3.19
   },
   "CREST": {
-   "close": 904.0,
-   "change_pct": -1.74
+   "close": 897.0,
+   "change_pct": 0.79
   },
   "CSY": {
-   "close": 8.6,
-   "change_pct": -1.49
+   "close": 8.75,
+   "change_pct": -1.69
   },
   "CYCL": {
-   "close": 1089.0,
-   "change_pct": -0.55
+   "close": 1039.9,
+   "change_pct": -1.43
   },
   "CZBIL": {
-   "close": 225.0,
-   "change_pct": 1.44
+   "close": 224.0,
+   "change_pct": -0.71
   },
   "DDBL": {
-   "close": 858.0,
-   "change_pct": -0.1
+   "close": 859.5,
+   "change_pct": 0.76
   },
   "DHEL": {
-   "close": 458.9,
-   "change_pct": -0.24
+   "close": 459.0,
+   "change_pct": 0.92
   },
   "DHPL": {
-   "close": 265.0,
-   "change_pct": 2.32
+   "close": 266.2,
+   "change_pct": -1.3
   },
   "DLBS": {
-   "close": 962.0,
-   "change_pct": -0.82
+   "close": 984.0,
+   "change_pct": 0.03
   },
   "DOLTI": {
-   "close": 319.9,
-   "change_pct": 0.91
+   "close": 329.5,
+   "change_pct": 0.46
   },
   "DORDI": {
-   "close": 271.0,
-   "change_pct": 0.33
+   "close": 270.5,
+   "change_pct": -0.51
   },
   "EBL": {
-   "close": 716.0,
+   "close": 716.8,
    "change_pct": 0.0
   },
   "EBLD91": {
-   "close": 1200.0,
-   "change_pct": -2.04
+   "close": 1250.0,
+   "change_pct": 6.2
   },
   "EDBL": {
-   "close": 553.1,
-   "change_pct": 0.56
+   "close": 556.0,
+   "change_pct": -0.7
   },
   "EHPL": {
-   "close": 319.0,
-   "change_pct": 0.03
+   "close": 315.0,
+   "change_pct": -0.94
   },
   "ENL": {
-   "close": 481.8,
-   "change_pct": 1.45
+   "close": 485.3,
+   "change_pct": -0.12
   },
   "FMDBL": {
-   "close": 656.1,
-   "change_pct": -1.49
+   "close": 644.9,
+   "change_pct": -0.63
   },
   "FOWAD": {
-   "close": 779.0,
-   "change_pct": -1.39
+   "close": 766.5,
+   "change_pct": 0.2
   },
   "GBBL": {
-   "close": 413.1,
+   "close": 414.0,
    "change_pct": 0.0
   },
   "GBIME": {
-   "close": 283.1,
-   "change_pct": 0.57
+   "close": 282.0,
+   "change_pct": -0.14
   },
   "GBIMESY2": {
-   "close": 9.4,
-   "change_pct": 3.52
+   "close": 9.31,
+   "change_pct": -2.0
   },
   "GBLBS": {
-   "close": 612.0,
-   "change_pct": 0.81
+   "close": 610.0,
+   "change_pct": -1.6
   },
   "GCIL": {
-   "close": 331.5,
-   "change_pct": 0.15
+   "close": 333.0,
+   "change_pct": -0.3
   },
   "GFCL": {
-   "close": 548.0,
-   "change_pct": 1.71
+   "close": 550.0,
+   "change_pct": -0.9
   },
   "GHL": {
-   "close": 319.0,
-   "change_pct": 2.84
+   "close": 310.9,
+   "change_pct": -0.99
   },
   "GIBF1": {
-   "close": 10.3,
-   "change_pct": 0.98
+   "close": 10.7,
+   "change_pct": 0.94
   },
   "GILB": {
-   "close": 1010.0,
-   "change_pct": 0.38
+   "close": 988.5,
+   "change_pct": -1.35
   },
   "GLBSL": {
-   "close": 1345.0,
-   "change_pct": 1.51
+   "close": 1331.0,
+   "change_pct": 1.98
   },
   "GLH": {
    "close": 255.0,
-   "change_pct": 0.24
-  },
-  "GMFBS": {
-   "close": 915.0,
-   "change_pct": 0.55
-  },
-  "GMFIL": {
-   "close": 390.0,
-   "change_pct": 1.04
-  },
-  "GMLI": {
-   "close": 795.0,
-   "change_pct": 1.27
-  },
-  "GRDBL": {
-   "close": 863.0,
-   "change_pct": -0.58
-  },
-  "GSY": {
-   "close": 9.14,
-   "change_pct": 0.0
-  },
-  "GUFL": {
-   "close": 497.9,
-   "change_pct": 1.2
-  },
-  "GVL": {
-   "close": 548.0,
-   "change_pct": 1.86
-  },
-  "H8020": {
-   "close": 11.6,
-   "change_pct": 0.87
-  },
-  "HATHY": {
-   "close": 408.0,
-   "change_pct": -0.97
-  },
-  "HBL": {
-   "close": 205.8,
    "change_pct": 0.39
   },
-  "HDHPC": {
-   "close": 205.5,
-   "change_pct": 0.74
+  "GMFBS": {
+   "close": 890.0,
+   "change_pct": 0.01
   },
-  "HDL": {
-   "close": 1317.0,
-   "change_pct": 0.15
+  "GMFIL": {
+   "close": 392.0,
+   "change_pct": -1.43
   },
-  "HEI": {
-   "close": 409.0,
-   "change_pct": 0.25
+  "GMLI": {
+   "close": 795.9,
+   "change_pct": 0.73
   },
-  "HFIN": {
-   "close": 445.0,
-   "change_pct": -1.55
+  "GRDBL": {
+   "close": 848.1,
+   "change_pct": -0.81
   },
-  "HHL": {
-   "close": 339.0,
-   "change_pct": 0.33
-  },
-  "HIDCL": {
-   "close": 244.9,
-   "change_pct": 0.57
-  },
-  "HIDCLP": {
-   "close": 183.3,
-   "change_pct": -0.38
-  },
-  "HIMSTAR": {
-   "close": 588.0,
-   "change_pct": 1.41
-  },
-  "HLBSL": {
-   "close": 840.0,
-   "change_pct": -0.83
-  },
-  "HLI": {
-   "close": 288.4,
-   "change_pct": 0.14
-  },
-  "HLICF": {
-   "close": 8.4,
-   "change_pct": 0.6
-  },
-  "HPPL": {
-   "close": 416.7,
-   "change_pct": 0.65
-  },
-  "HRL": {
-   "close": 443.5,
-   "change_pct": -2.31
-  },
-  "HURJA": {
-   "close": 277.0,
-   "change_pct": 0.36
-  },
-  "ICFC": {
-   "close": 611.3,
-   "change_pct": 0.86
-  },
-  "ICFCD89": {
-   "close": 1150.0,
-   "change_pct": -0.04
-  },
-  "IGI": {
-   "close": 370.0,
-   "change_pct": 0.0
-  },
-  "IHL": {
-   "close": 305.0,
-   "change_pct": 0.99
-  },
-  "ILBS": {
-   "close": 889.9,
-   "change_pct": 0.1
-  },
-  "ILI": {
-   "close": 423.0,
-   "change_pct": 0.95
-  },
-  "JBBL": {
-   "close": 353.4,
-   "change_pct": -0.03
-  },
-  "JBLB": {
-   "close": 1241.0,
+  "GSY": {
+   "close": 9.1,
    "change_pct": -0.11
   },
+  "GUFL": {
+   "close": 503.0,
+   "change_pct": -2.5
+  },
+  "GVL": {
+   "close": 544.9,
+   "change_pct": -0.58
+  },
+  "GWFD83": {
+   "close": 1050.0,
+   "change_pct": -0.19
+  },
+  "H8020": {
+   "close": 11.5,
+   "change_pct": 0.44
+  },
+  "HATHY": {
+   "close": 422.5,
+   "change_pct": 2.3
+  },
+  "HBL": {
+   "close": 205.5,
+   "change_pct": -1.01
+  },
+  "HDHPC": {
+   "close": 204.1,
+   "change_pct": -0.68
+  },
+  "HDL": {
+   "close": 1290.1,
+   "change_pct": -1.95
+  },
+  "HEI": {
+   "close": 412.9,
+   "change_pct": -0.07
+  },
+  "HFIN": {
+   "close": 455.1,
+   "change_pct": 0.66
+  },
+  "HHL": {
+   "close": 335.0,
+   "change_pct": -0.3
+  },
+  "HIDCL": {
+   "close": 242.9,
+   "change_pct": 0.37
+  },
+  "HIDCLP": {
+   "close": 183.0,
+   "change_pct": -0.33
+  },
+  "HIMSTAR": {
+   "close": 612.0,
+   "change_pct": 1.16
+  },
+  "HLBSL": {
+   "close": 784.0,
+   "change_pct": 0.9
+  },
+  "HLI": {
+   "close": 287.0,
+   "change_pct": -1.17
+  },
+  "HLICF": {
+   "close": 8.2,
+   "change_pct": -2.96
+  },
+  "HPPL": {
+   "close": 411.8,
+   "change_pct": 0.44
+  },
+  "HRL": {
+   "close": 433.0,
+   "change_pct": -1.39
+  },
+  "HURJA": {
+   "close": 274.0,
+   "change_pct": -1.44
+  },
+  "ICFC": {
+   "close": 613.0,
+   "change_pct": -0.49
+  },
+  "ICFCD88": {
+   "close": 1195.1,
+   "change_pct": 0.42
+  },
+  "ICFCD89": {
+   "close": 1164.0,
+   "change_pct": 0.17
+  },
+  "IGI": {
+   "close": 374.7,
+   "change_pct": -0.82
+  },
+  "IHL": {
+   "close": 299.9,
+   "change_pct": -0.37
+  },
+  "ILBS": {
+   "close": 845.0,
+   "change_pct": -3.76
+  },
+  "ILI": {
+   "close": 426.0,
+   "change_pct": 0.47
+  },
+  "JBBL": {
+   "close": 354.8,
+   "change_pct": -0.62
+  },
+  "JBLB": {
+   "close": 1205.0,
+   "change_pct": -1.07
+  },
   "JFL": {
-   "close": 263.5,
-   "change_pct": 0.08
+   "close": 262.0,
+   "change_pct": -0.8
   },
   "JHAPA": {
-   "close": 750.0,
-   "change_pct": -0.4
+   "close": 771.2,
+   "change_pct": 1.07
   },
   "JOSHI": {
-   "close": 250.0,
-   "change_pct": 0.77
+   "close": 249.0,
+   "change_pct": -0.8
   },
   "JSLBB": {
-   "close": 800.0,
-   "change_pct": -0.74
+   "close": 768.0,
+   "change_pct": -1.3
   },
   "KBL": {
-   "close": 235.9,
-   "change_pct": 0.38
+   "close": 234.1,
+   "change_pct": -0.59
   },
   "KBSH": {
-   "close": 928.0,
-   "change_pct": -0.75
+   "close": 755.1,
+   "change_pct": -1.68
   },
   "KDBY": {
-   "close": 10.33,
-   "change_pct": 0.78
+   "close": 10.45,
+   "change_pct": 1.75
   },
   "KDL": {
-   "close": 448.0,
-   "change_pct": 0.45
+   "close": 449.6,
+   "change_pct": -0.46
   },
   "KEF": {
-   "close": 9.82,
-   "change_pct": 2.29
+   "close": 9.64,
+   "change_pct": 0.1
   },
   "KHPL": {
    "close": 542.0,
-   "change_pct": -0.51
-  },
-  "KKHC": {
-   "close": 252.0,
-   "change_pct": 0.4
-  },
-  "KMCDB": {
-   "close": 757.0,
-   "change_pct": 0.66
-  },
-  "KPCL": {
-   "close": 465.0,
-   "change_pct": -0.64
-  },
-  "KSBBL": {
-   "close": 473.0,
-   "change_pct": 0.21
-  },
-  "KSY": {
-   "close": 9.01,
-   "change_pct": -3.33
-  },
-  "LBBL": {
-   "close": 532.0,
-   "change_pct": 0.8
-  },
-  "LEC": {
-   "close": 224.9,
-   "change_pct": 1.08
-  },
-  "LICN": {
-   "close": 780.0,
-   "change_pct": 0.15
-  },
-  "LLBS": {
-   "close": 798.9,
-   "change_pct": -0.76
-  },
-  "LSL": {
-   "close": 275.0,
-   "change_pct": -0.04
-  },
-  "LUK": {
-   "close": 9.8,
-   "change_pct": 1.03
-  },
-  "LVF2": {
-   "close": 9.1,
-   "change_pct": -2.15
-  },
-  "MABEL": {
-   "close": 440.0,
-   "change_pct": -2.68
-  },
-  "MAKAR": {
-   "close": 462.0,
-   "change_pct": -0.43
-  },
-  "MANDU": {
-   "close": 836.0,
-   "change_pct": -1.99
-  },
-  "MATRI": {
-   "close": 640.0,
-   "change_pct": -3.18
-  },
-  "MBJC": {
-   "close": 337.1,
-   "change_pct": 0.63
-  },
-  "MBL": {
-   "close": 279.4,
-   "change_pct": -0.04
-  },
-  "MBLEF": {
-   "close": 9.51,
-   "change_pct": 0.42
-  },
-  "MCHL": {
-   "close": 253.0,
-   "change_pct": -0.78
-  },
-  "MDB": {
-   "close": 522.1,
-   "change_pct": -0.36
-  },
-  "MEHL": {
-   "close": 243.9,
-   "change_pct": 0.16
-  },
-  "MEL": {
-   "close": 205.1,
-   "change_pct": 0.1
-  },
-  "MEN": {
-   "close": 570.0,
-   "change_pct": 0.35
-  },
-  "MERO": {
-   "close": 570.0,
-   "change_pct": 0.0
-  },
-  "MFIL": {
-   "close": 673.0,
-   "change_pct": 0.46
-  },
-  "MHCL": {
-   "close": 277.5,
-   "change_pct": -0.89
-  },
-  "MHL": {
-   "close": 517.4,
-   "change_pct": -1.24
-  },
-  "MHNL": {
-   "close": 275.3,
-   "change_pct": -0.25
-  },
-  "MKCL": {
-   "close": 560.5,
-   "change_pct": 4.67
-  },
-  "MKHC": {
-   "close": 263.0,
-   "change_pct": 1.15
-  },
-  "MKHL": {
-   "close": 484.0,
-   "change_pct": -1.02
-  },
-  "MKJC": {
-   "close": 272.8,
-   "change_pct": -0.8
-  },
-  "MLBBL": {
-   "close": 930.0,
-   "change_pct": -0.32
-  },
-  "MLBL": {
-   "close": 366.9,
    "change_pct": 0.74
   },
+  "KKHC": {
+   "close": 247.5,
+   "change_pct": -0.4
+  },
+  "KMCDB": {
+   "close": 750.0,
+   "change_pct": -0.79
+  },
+  "KPCL": {
+   "close": 459.0,
+   "change_pct": -0.91
+  },
+  "KSBBL": {
+   "close": 475.3,
+   "change_pct": 0.06
+  },
+  "KSY": {
+   "close": 9.0,
+   "change_pct": -0.55
+  },
+  "LBBL": {
+   "close": 528.4,
+   "change_pct": -0.11
+  },
+  "LEC": {
+   "close": 222.9,
+   "change_pct": -0.27
+  },
+  "LICN": {
+   "close": 775.1,
+   "change_pct": 0.01
+  },
+  "LLBS": {
+   "close": 777.0,
+   "change_pct": -1.77
+  },
+  "LSL": {
+   "close": 276.0,
+   "change_pct": -1.08
+  },
+  "LVF2": {
+   "close": 9.2,
+   "change_pct": 1.32
+  },
+  "MABEL": {
+   "close": 474.9,
+   "change_pct": 6.94
+  },
+  "MAKAR": {
+   "close": 461.3,
+   "change_pct": -0.58
+  },
+  "MANDU": {
+   "close": 848.0,
+   "change_pct": -0.12
+  },
+  "MATRI": {
+   "close": 645.0,
+   "change_pct": 1.57
+  },
+  "MBJC": {
+   "close": 333.5,
+   "change_pct": -0.36
+  },
+  "MBL": {
+   "close": 280.7,
+   "change_pct": -0.11
+  },
+  "MBLEF": {
+   "close": 9.47,
+   "change_pct": -0.94
+  },
+  "MCHL": {
+   "close": 250.0,
+   "change_pct": -0.4
+  },
+  "MDB": {
+   "close": 522.2,
+   "change_pct": -0.91
+  },
+  "MEHL": {
+   "close": 242.1,
+   "change_pct": -0.37
+  },
+  "MEL": {
+   "close": 206.0,
+   "change_pct": -0.24
+  },
+  "MEN": {
+   "close": 572.1,
+   "change_pct": -0.5
+  },
+  "MERO": {
+   "close": 566.6,
+   "change_pct": -0.6
+  },
+  "MFIL": {
+   "close": 675.9,
+   "change_pct": 0.13
+  },
+  "MHCL": {
+   "close": 281.0,
+   "change_pct": 2.18
+  },
+  "MHL": {
+   "close": 515.1,
+   "change_pct": -1.32
+  },
+  "MHNL": {
+   "close": 272.8,
+   "change_pct": -2.4
+  },
+  "MKCL": {
+   "close": 524.0,
+   "change_pct": -2.6
+  },
+  "MKHC": {
+   "close": 260.0,
+   "change_pct": 0.39
+  },
+  "MKHL": {
+   "close": 495.0,
+   "change_pct": 0.61
+  },
+  "MKJC": {
+   "close": 273.0,
+   "change_pct": -0.04
+  },
+  "MLBBL": {
+   "close": 901.4,
+   "change_pct": -2.55
+  },
+  "MLBL": {
+   "close": 364.7,
+   "change_pct": -0.79
+  },
   "MLBS": {
-   "close": 890.3,
-   "change_pct": -2.16
+   "close": 877.3,
+   "change_pct": -1.2
   },
   "MLBSL": {
-   "close": 1034.9,
-   "change_pct": 0.68
+   "close": 1000.0,
+   "change_pct": 2.04
   },
   "MMF1": {
-   "close": 9.4,
-   "change_pct": 4.44
+   "close": 9.2,
+   "change_pct": 1.1
   },
   "MMKJL": {
-   "close": 399.9,
-   "change_pct": 1.73
+   "close": 395.0,
+   "change_pct": -1.0
   },
   "MNBBL": {
-   "close": 337.0,
-   "change_pct": 0.3
+   "close": 329.8,
+   "change_pct": -0.09
   },
   "MNMF1": {
-   "close": 9.1,
+   "close": 9.13,
    "change_pct": 0.0
   },
   "MPFL": {
-   "close": 537.0,
-   "change_pct": 0.09
+   "close": 555.0,
+   "change_pct": -0.89
   },
   "MSHL": {
-   "close": 545.0,
-   "change_pct": 0.0
+   "close": 550.8,
+   "change_pct": 0.35
   },
   "MSLB": {
-   "close": 1130.0,
-   "change_pct": -1.22
+   "close": 1190.0,
+   "change_pct": 2.13
   },
   "NABBC": {
-   "close": 609.8,
-   "change_pct": 0.79
+   "close": 555.0,
+   "change_pct": -6.49
   },
   "NABIL": {
-   "close": 551.0,
-   "change_pct": 0.2
+   "close": 554.0,
+   "change_pct": -0.23
   },
   "NADEP": {
-   "close": 615.0,
-   "change_pct": -0.16
+   "close": 605.0,
+   "change_pct": 0.0
   },
-  "NBF2": {
-   "close": 9.1,
-   "change_pct": -0.22
+  "NBBD2085": {
+   "close": 1125.0,
+   "change_pct": -2.17
   },
   "NBF3": {
    "close": 9.07,
-   "change_pct": -0.33
+   "change_pct": 0.11
   },
   "NBL": {
-   "close": 314.0,
-   "change_pct": -0.25
+   "close": 314.6,
+   "change_pct": -0.13
   },
   "NBLD85": {
-   "close": 1055.1,
-   "change_pct": -2.76
+   "close": 1115.0,
+   "change_pct": 1.46
+  },
+  "NBLD87": {
+   "close": 1145.0,
+   "change_pct": 2.94
   },
   "NESDO": {
-   "close": 1225.0,
-   "change_pct": 0.49
+   "close": 1208.9,
+   "change_pct": -0.91
   },
   "NFS": {
-   "close": 465.0,
-   "change_pct": 6.63
+   "close": 499.0,
+   "change_pct": -2.2
   },
   "NGPL": {
-   "close": 389.0,
-   "change_pct": -0.28
+   "close": 387.8,
+   "change_pct": -0.18
   },
   "NHDL": {
-   "close": 649.8,
-   "change_pct": -0.03
+   "close": 647.0,
+   "change_pct": -1.22
   },
   "NHPC": {
-   "close": 249.0,
-   "change_pct": 0.4
+   "close": 248.0,
+   "change_pct": -0.4
   },
   "NIBLGF": {
    "close": 9.05,
-   "change_pct": 0.44
+   "change_pct": -0.66
   },
   "NIBLSTF": {
-   "close": 8.44,
-   "change_pct": -0.35
-  },
-  "NIBSF2": {
-   "close": 8.95,
-   "change_pct": 0.22
-  },
-  "NICA": {
-   "close": 247.0,
-   "change_pct": -0.2
-  },
-  "NICBF": {
-   "close": 9.18,
-   "change_pct": 0.44
-  },
-  "NICFC": {
-   "close": 9.2,
-   "change_pct": 2.56
-  },
-  "NICGF2": {
-   "close": 9.0,
-   "change_pct": 0.11
-  },
-  "NICL": {
-   "close": 415.0,
+   "close": 8.79,
    "change_pct": 0.0
   },
+  "NIBSF2": {
+   "close": 8.86,
+   "change_pct": -1.01
+  },
+  "NICA": {
+   "close": 246.0,
+   "change_pct": -1.2
+  },
+  "NICFC": {
+   "close": 9.07,
+   "change_pct": -0.33
+  },
+  "NICGF2": {
+   "close": 8.9,
+   "change_pct": -0.34
+  },
+  "NICL": {
+   "close": 411.1,
+   "change_pct": -1.11
+  },
   "NICLBSL": {
-   "close": 490.1,
-   "change_pct": -0.39
+   "close": 490.0,
+   "change_pct": 0.41
   },
   "NICSF": {
-   "close": 8.8,
-   "change_pct": -1.12
+   "close": 8.51,
+   "change_pct": -2.18
   },
   "NIFRA": {
-   "close": 240.3,
-   "change_pct": -0.12
-  },
-  "NIFRAGED": {
-   "close": 1086.0,
-   "change_pct": -0.06
+   "close": 239.5,
+   "change_pct": -0.25
   },
   "NIL": {
-   "close": 527.0,
-   "change_pct": -0.38
+   "close": 530.0,
+   "change_pct": 0.38
   },
   "NIMB": {
-   "close": 210.3,
-   "change_pct": -0.1
+   "close": 211.0,
+   "change_pct": -0.99
   },
   "NIMBPO": {
-   "close": 155.5,
-   "change_pct": -2.81
+   "close": 161.7,
+   "change_pct": 0.43
   },
   "NLG": {
-   "close": 487.0,
-   "change_pct": 0.83
+   "close": 485.9,
+   "change_pct": 0.0
   },
   "NLIC": {
-   "close": 716.4,
-   "change_pct": 0.34
+   "close": 719.0,
+   "change_pct": 0.17
   },
   "NLICL": {
-   "close": 558.5,
-   "change_pct": -0.59
+   "close": 562.7,
+   "change_pct": 0.48
   },
   "NMB": {
    "close": 280.0,
-   "change_pct": 0.36
+   "change_pct": -0.46
   },
   "NMBHF2": {
-   "close": 9.3,
-   "change_pct": 1.09
+   "close": 9.25,
+   "change_pct": 0.65
   },
   "NMBMF": {
-   "close": 594.9,
-   "change_pct": -0.35
+   "close": 579.0,
+   "change_pct": -1.19
   },
   "NMFBS": {
-   "close": 1187.0,
-   "change_pct": -1.41
+   "close": 1155.0,
+   "change_pct": -1.7
   },
   "NMIC": {
-   "close": 652.0,
-   "change_pct": -0.94
+   "close": 659.1,
+   "change_pct": -0.96
   },
   "NMLBBL": {
-   "close": 469.0,
-   "change_pct": -0.21
+   "close": 460.0,
+   "change_pct": -1.08
   },
   "NRIC": {
-   "close": 819.0,
-   "change_pct": 0.5
+   "close": 798.1,
+   "change_pct": -1.47
   },
   "NRM": {
-   "close": 280.5,
-   "change_pct": 0.86
+   "close": 278.2,
+   "change_pct": -1.07
   },
   "NRN": {
-   "close": 1361.1,
-   "change_pct": 0.6
-  },
-  "NSIF2": {
-   "close": 10.12,
-   "change_pct": 0.2
+   "close": 1350.0,
+   "change_pct": -0.08
   },
   "NSY": {
-   "close": 9.29,
-   "change_pct": 2.88
+   "close": 9.05,
+   "change_pct": -0.66
   },
   "NTC": {
-   "close": 929.2,
-   "change_pct": -0.92
+   "close": 936.3,
+   "change_pct": 0.14
   },
   "NUBL": {
-   "close": 604.0,
-   "change_pct": 0.0
+   "close": 601.0,
+   "change_pct": -0.5
   },
   "NWCL": {
-   "close": 393.5,
-   "change_pct": 1.63
+   "close": 374.0,
+   "change_pct": -0.61
   },
   "NYADI": {
-   "close": 310.4,
-   "change_pct": -1.46
+   "close": 312.1,
+   "change_pct": -1.55
   },
   "OHL": {
-   "close": 635.0,
-   "change_pct": 0.63
+   "close": 636.0,
+   "change_pct": -0.47
   },
   "OMPL": {
-   "close": 623.9,
-   "change_pct": -1.13
+   "close": 627.6,
+   "change_pct": 1.67
   },
   "PBD88": {
-   "close": 1255.0,
-   "change_pct": -1.18
+   "close": 1305.0,
+   "change_pct": 0.54
+  },
+  "PBLD84": {
+   "close": 1065.0,
+   "change_pct": 0.47
   },
   "PCBL": {
-   "close": 284.0,
-   "change_pct": 1.0
+   "close": 281.0,
+   "change_pct": -0.71
   },
   "PCIL": {
-   "close": 505.5,
-   "change_pct": 0.86
+   "close": 510.0,
+   "change_pct": 0.39
   },
   "PFL": {
-   "close": 290.0,
-   "change_pct": 0.0
+   "close": 295.0,
+   "change_pct": -1.67
   },
   "PHCL": {
-   "close": 383.5,
-   "change_pct": 0.42
+   "close": 377.0,
+   "change_pct": -0.97
   },
   "PMHPL": {
    "close": 303.0,
-   "change_pct": 0.9
+   "change_pct": 0.66
   },
   "PMLI": {
-   "close": 356.0,
-   "change_pct": 0.82
+   "close": 368.0,
+   "change_pct": 1.21
   },
   "PPCL": {
-   "close": 349.0,
-   "change_pct": 0.29
+   "close": 346.0,
+   "change_pct": -0.29
   },
   "PPL": {
-   "close": 314.0,
-   "change_pct": 0.0
-  },
-  "PRIN": {
-   "close": 597.0,
-   "change_pct": 1.17
-  },
-  "PROFL": {
-   "close": 348.0,
-   "change_pct": 0.32
-  },
-  "PRSF": {
-   "close": 12.85,
-   "change_pct": -0.62
-  },
-  "PRVU": {
-   "close": 188.5,
-   "change_pct": 0.53
-  },
-  "PSF": {
-   "close": 11.67,
-   "change_pct": -0.43
-  },
-  "PURE": {
-   "close": 680.0,
-   "change_pct": -2.16
-  },
-  "RADHI": {
-   "close": 659.0,
-   "change_pct": -1.26
-  },
-  "RAWA": {
-   "close": 413.0,
-   "change_pct": -0.84
-  },
-  "RBBD2088": {
-   "close": 1111.2,
-   "change_pct": -0.87
-  },
-  "RBBF40": {
-   "close": 9.4,
-   "change_pct": 2.73
-  },
-  "RBCL": {
-   "close": 14090.0,
-   "change_pct": 2.85
-  },
-  "RFPL": {
-   "close": 381.0,
-   "change_pct": 0.85
-  },
-  "RHGCL": {
-   "close": 251.7,
-   "change_pct": 0.44
-  },
-  "RHPL": {
-   "close": 160.0,
-   "change_pct": 0.06
-  },
-  "RIDI": {
-   "close": 321.0,
-   "change_pct": 0.03
-  },
-  "RLEL": {
-   "close": 569.0,
-   "change_pct": 0.18
-  },
-  "RLFL": {
-   "close": 384.0,
-   "change_pct": 1.32
-  },
-  "RMF1": {
-   "close": 9.3,
-   "change_pct": 1.09
-  },
-  "RMF2": {
-   "close": 9.4,
-   "change_pct": -2.49
-  },
-  "RNLI": {
-   "close": 441.0,
-   "change_pct": 0.16
-  },
-  "RSDC": {
-   "close": 593.0,
-   "change_pct": -0.34
-  },
-  "RSML": {
-   "close": 2760.0,
-   "change_pct": 0.15
-  },
-  "RSY": {
-   "close": 9.61,
-   "change_pct": -0.93
-  },
-  "RURU": {
-   "close": 592.0,
-   "change_pct": 0.51
-  },
-  "SABBL": {
-   "close": 745.0,
-   "change_pct": 1.62
-  },
-  "SADBL": {
-   "close": 373.9,
-   "change_pct": 0.24
-  },
-  "SAGAR": {
-   "close": 1438.0,
-   "change_pct": 0.49
-  },
-  "SAGF": {
-   "close": 9.46,
-   "change_pct": 0.64
-  },
-  "SAHAS": {
-   "close": 751.0,
-   "change_pct": 0.27
-  },
-  "SAIL": {
-   "close": 825.7,
-   "change_pct": 1.94
-  },
-  "SALICO": {
-   "close": 480.0,
-   "change_pct": -0.83
-  },
-  "SANIMA": {
-   "close": 406.0,
-   "change_pct": 0.02
-  },
-  "SANVI": {
-   "close": 480.2,
-   "change_pct": -0.17
-  },
-  "SAPDBL": {
-   "close": 544.3,
-   "change_pct": -0.26
-  },
-  "SARBTM": {
-   "close": 703.0,
-   "change_pct": -3.7
-  },
-  "SBCF": {
-   "close": 9.2,
-   "change_pct": 1.66
-  },
-  "SBI": {
-   "close": 427.8,
-   "change_pct": -0.05
-  },
-  "SBL": {
-   "close": 440.0,
-   "change_pct": 0.69
-  },
-  "SBLD2091": {
-   "close": 1150.0,
+   "close": 313.9,
    "change_pct": -0.03
   },
-  "SCB": {
-   "close": 641.5,
-   "change_pct": 0.23
+  "PRIN": {
+   "close": 603.0,
+   "change_pct": -0.82
   },
-  "SCBD": {
-   "close": 1110.0,
+  "PROFL": {
+   "close": 352.0,
+   "change_pct": -1.81
+  },
+  "PRSF": {
+   "close": 12.88,
    "change_pct": 0.0
   },
-  "SEF": {
-   "close": 10.2,
-   "change_pct": 1.49
+  "PRVU": {
+   "close": 187.2,
+   "change_pct": -0.95
   },
-  "SFEF": {
-   "close": 9.08,
+  "PSF": {
+   "close": 11.75,
+   "change_pct": 0.34
+  },
+  "PURE": {
+   "close": 672.0,
    "change_pct": -0.44
   },
-  "SFMF": {
-   "close": 10.1,
-   "change_pct": 2.54
+  "RADHI": {
+   "close": 655.1,
+   "change_pct": -0.3
   },
-  "SGHC": {
-   "close": 358.8,
-   "change_pct": -0.88
+  "RAWA": {
+   "close": 417.9,
+   "change_pct": 0.63
   },
-  "SGIC": {
-   "close": 376.0,
-   "change_pct": 0.27
+  "RBBD2088": {
+   "close": 1145.0,
+   "change_pct": -0.43
   },
-  "SHEL": {
-   "close": 307.6,
-   "change_pct": 0.65
+  "RBBF40": {
+   "close": 9.05,
+   "change_pct": -0.55
   },
-  "SHINE": {
-   "close": 407.0,
-   "change_pct": 0.25
+  "RBCL": {
+   "close": 14532.0,
+   "change_pct": -2.47
   },
-  "SHINED": {
-   "close": 1162.0,
-   "change_pct": -0.68
+  "RBCLPO": {
+   "close": 11788.0,
+   "change_pct": -2.78
   },
-  "SHIVM": {
-   "close": 663.0,
-   "change_pct": 0.24
-  },
-  "SHL": {
-   "close": 559.0,
-   "change_pct": 0.18
-  },
-  "SHLB": {
-   "close": 1240.0,
-   "change_pct": 0.01
-  },
-  "SHPC": {
-   "close": 570.0,
-   "change_pct": 0.18
-  },
-  "SICL": {
-   "close": 510.0,
-   "change_pct": -0.39
-  },
-  "SIFC": {
-   "close": 464.0,
-   "change_pct": 0.87
-  },
-  "SIGS2": {
-   "close": 9.86,
-   "change_pct": 0.41
-  },
-  "SIGS3": {
-   "close": 10.86,
-   "change_pct": 0.0
-  },
-  "SIKLES": {
-   "close": 516.0,
-   "change_pct": -1.73
-  },
-  "SINDU": {
-   "close": 407.0,
-   "change_pct": 0.0
-  },
-  "SIPD": {
-   "close": 529.9,
-   "change_pct": -0.86
-  },
-  "SJCL": {
-   "close": 243.6,
-   "change_pct": 2.31
-  },
-  "SJLIC": {
-   "close": 428.5,
-   "change_pct": 0.94
-  },
-  "SKBBL": {
-   "close": 747.0,
-   "change_pct": 0.25
-  },
-  "SKHEL": {
-   "close": 689.9,
-   "change_pct": 2.72
-  },
-  "SKHL": {
-   "close": 595.0,
-   "change_pct": 0.85
-  },
-  "SLBBL": {
-   "close": 804.0,
-   "change_pct": -0.12
-  },
-  "SLBSL": {
-   "close": 760.0,
-   "change_pct": -1.83
-  },
-  "SLCF": {
-   "close": 9.21,
-   "change_pct": 0.0
-  },
-  "SMATA": {
-   "close": 591.8,
-   "change_pct": -0.2
-  },
-  "SMB": {
-   "close": 1745.0,
-   "change_pct": -1.13
-  },
-  "SMFBS": {
-   "close": 1312.0,
-   "change_pct": -2.81
-  },
-  "SMH": {
-   "close": 577.0,
-   "change_pct": -1.87
-  },
-  "SMHL": {
-   "close": 495.0,
-   "change_pct": 0.2
-  },
-  "SMJC": {
-   "close": 421.9,
-   "change_pct": -0.02
-  },
-  "SMPDA": {
-   "close": 672.0,
-   "change_pct": -2.75
-  },
-  "SNLI": {
-   "close": 411.0,
-   "change_pct": -0.24
-  },
-  "SNORL": {
-   "close": 679.0,
-   "change_pct": 2.86
-  },
-  "SOHL": {
-   "close": 622.0,
-   "change_pct": 0.53
-  },
-  "SONA": {
-   "close": 422.9,
-   "change_pct": 1.17
-  },
-  "SOPL": {
-   "close": 505.0,
-   "change_pct": -1.75
-  },
-  "SPC": {
-   "close": 421.0,
-   "change_pct": -0.21
-  },
-  "SPDL": {
-   "close": 345.5,
-   "change_pct": -0.97
-  },
-  "SPHL": {
-   "close": 447.5,
-   "change_pct": 0.11
-  },
-  "SPIL": {
-   "close": 584.9,
-   "change_pct": 0.0
-  },
-  "SPL": {
-   "close": 519.0,
-   "change_pct": -0.92
-  },
-  "SRLI": {
-   "close": 368.1,
+  "RFPL": {
+   "close": 386.0,
    "change_pct": -0.49
   },
-  "SSHL": {
-   "close": 197.0,
-   "change_pct": 0.0
+  "RHGCL": {
+   "close": 248.9,
+   "change_pct": 0.73
   },
-  "STC": {
-   "close": 5849.1,
-   "change_pct": 0.85
+  "RHPL": {
+   "close": 157.9,
+   "change_pct": -0.88
   },
-  "SWASTIK": {
-   "close": 1387.0,
-   "change_pct": 1.24
+  "RIDI": {
+   "close": 318.0,
+   "change_pct": -0.9
   },
-  "SWBBL": {
-   "close": 692.0,
-   "change_pct": 1.17
+  "RLEL": {
+   "close": 581.0,
+   "change_pct": -1.36
   },
-  "SWMF": {
-   "close": 603.0,
-   "change_pct": 0.2
+  "RLFL": {
+   "close": 392.8,
+   "change_pct": -1.55
   },
-  "SYPNL": {
-   "close": 1114.0,
-   "change_pct": 4.7
+  "RMF2": {
+   "close": 9.22,
+   "change_pct": -2.95
   },
-  "TAMOR": {
-   "close": 586.7,
-   "change_pct": 0.12
+  "RNLI": {
+   "close": 442.7,
+   "change_pct": 0.27
   },
-  "TPC": {
-   "close": 373.0,
-   "change_pct": -0.53
+  "RSDC": {
+   "close": 577.0,
+   "change_pct": -1.37
   },
-  "TPKHL": {
-   "close": 397.0,
-   "change_pct": -1.22
+  "RSML": {
+   "close": 2743.0,
+   "change_pct": -0.44
   },
-  "TRH": {
-   "close": 860.0,
-   "change_pct": 1.71
+  "RSY": {
+   "close": 9.68,
+   "change_pct": -0.72
   },
-  "TSHL": {
-   "close": 329.5,
-   "change_pct": 1.32
-  },
-  "TTL": {
-   "close": 509.0,
-   "change_pct": -0.2
-  },
-  "TVCL": {
-   "close": 258.9,
-   "change_pct": 1.33
-  },
-  "UAIL": {
-   "close": 352.7,
-   "change_pct": 0.77
-  },
-  "UHEWA": {
-   "close": 593.9,
-   "change_pct": 0.88
-  },
-  "ULBSL": {
-   "close": 2330.0,
-   "change_pct": -1.4
-  },
-  "ULHC": {
-   "close": 318.6,
-   "change_pct": -0.13
-  },
-  "UMHL": {
-   "close": 508.8,
-   "change_pct": 0.55
-  },
-  "UMRH": {
-   "close": 480.0,
-   "change_pct": -0.41
-  },
-  "UNHPL": {
-   "close": 368.0,
-   "change_pct": 0.0
-  },
-  "UNLB": {
-   "close": 1179.9,
-   "change_pct": -1.51
-  },
-  "UPCL": {
-   "close": 327.8,
-   "change_pct": 0.55
-  },
-  "UPPER": {
-   "close": 187.7,
-   "change_pct": -0.16
-  },
-  "USHEC": {
-   "close": 535.0,
-   "change_pct": 0.0
-  },
-  "USHL": {
-   "close": 497.0,
-   "change_pct": 0.0
-  },
-  "USLB": {
-   "close": 869.0,
-   "change_pct": 0.46
-  },
-  "VLBS": {
+  "RURU": {
    "close": 591.0,
    "change_pct": -1.01
   },
-  "VLUCL": {
-   "close": 309.0,
+  "SABBL": {
+   "close": 750.0,
+   "change_pct": 0.04
+  },
+  "SADBL": {
+   "close": 374.0,
+   "change_pct": -1.06
+  },
+  "SAGAR": {
+   "close": 1427.0,
+   "change_pct": -1.07
+  },
+  "SAGF": {
+   "close": 9.25,
+   "change_pct": 0.0
+  },
+  "SAHAS": {
+   "close": 747.2,
+   "change_pct": -0.36
+  },
+  "SAIL": {
+   "close": 809.0,
+   "change_pct": -2.41
+  },
+  "SALICO": {
+   "close": 485.1,
+   "change_pct": 0.62
+  },
+  "SANIMA": {
+   "close": 405.9,
+   "change_pct": -0.02
+  },
+  "SANVI": {
+   "close": 481.9,
+   "change_pct": -0.02
+  },
+  "SAPDBL": {
+   "close": 543.0,
+   "change_pct": -1.27
+  },
+  "SARBTM": {
+   "close": 679.0,
+   "change_pct": -0.15
+  },
+  "SBCF": {
+   "close": 9.4,
+   "change_pct": 4.21
+  },
+  "SBD89": {
+   "close": 1251.0,
+   "change_pct": 0.48
+  },
+  "SBI": {
+   "close": 420.0,
+   "change_pct": -1.64
+  },
+  "SBL": {
+   "close": 438.5,
+   "change_pct": -0.45
+  },
+  "SBLD2091": {
+   "close": 1162.0,
+   "change_pct": -0.68
+  },
+  "SCB": {
+   "close": 643.9,
+   "change_pct": 0.45
+  },
+  "SEF": {
+   "close": 10.22,
+   "change_pct": 1.59
+  },
+  "SFEF": {
+   "close": 9.3,
+   "change_pct": 1.97
+  },
+  "SGHC": {
+   "close": 356.0,
+   "change_pct": 0.51
+  },
+  "SGIC": {
+   "close": 375.0,
+   "change_pct": -1.26
+  },
+  "SHEL": {
+   "close": 305.9,
+   "change_pct": -0.03
+  },
+  "SHINE": {
+   "close": 408.0,
+   "change_pct": 0.42
+  },
+  "SHINED": {
+   "close": 1165.0,
+   "change_pct": 0.0
+  },
+  "SHIVM": {
+   "close": 660.9,
+   "change_pct": -0.62
+  },
+  "SHL": {
+   "close": 561.4,
    "change_pct": -0.64
   },
+  "SHLB": {
+   "close": 1216.0,
+   "change_pct": -1.54
+  },
+  "SHPC": {
+   "close": 567.9,
+   "change_pct": -0.68
+  },
+  "SICL": {
+   "close": 518.9,
+   "change_pct": 0.93
+  },
+  "SIFC": {
+   "close": 465.5,
+   "change_pct": -0.87
+  },
+  "SIGS3": {
+   "close": 10.49,
+   "change_pct": 0.29
+  },
+  "SIKLES": {
+   "close": 512.3,
+   "change_pct": -0.89
+  },
+  "SINDU": {
+   "close": 394.9,
+   "change_pct": 1.78
+  },
+  "SIPD": {
+   "close": 530.0,
+   "change_pct": -1.85
+  },
+  "SJCL": {
+   "close": 240.0,
+   "change_pct": 0.42
+  },
+  "SJLIC": {
+   "close": 424.4,
+   "change_pct": -0.61
+  },
+  "SKBBL": {
+   "close": 742.9,
+   "change_pct": -0.42
+  },
+  "SKHEL": {
+   "close": 700.0,
+   "change_pct": -1.12
+  },
+  "SKHL": {
+   "close": 594.0,
+   "change_pct": -0.83
+  },
+  "SLBBL": {
+   "close": 810.0,
+   "change_pct": 1.0
+  },
+  "SLBSL": {
+   "close": 743.6,
+   "change_pct": 0.49
+  },
+  "SLCF": {
+   "close": 9.3,
+   "change_pct": 0.54
+  },
+  "SMATA": {
+   "close": 586.0,
+   "change_pct": 0.34
+  },
+  "SMB": {
+   "close": 1752.0,
+   "change_pct": -0.05
+  },
+  "SMFBS": {
+   "close": 1335.5,
+   "change_pct": -0.34
+  },
+  "SMH": {
+   "close": 575.1,
+   "change_pct": -1.22
+  },
+  "SMHL": {
+   "close": 487.9,
+   "change_pct": 0.02
+  },
+  "SMJC": {
+   "close": 421.8,
+   "change_pct": -0.75
+  },
+  "SMPDA": {
+   "close": 686.3,
+   "change_pct": 0.62
+  },
+  "SNLI": {
+   "close": 414.1,
+   "change_pct": -0.34
+  },
+  "SNORL": {
+   "close": 728.0,
+   "change_pct": 0.14
+  },
+  "SOHL": {
+   "close": 609.0,
+   "change_pct": -1.46
+  },
+  "SONA": {
+   "close": 422.0,
+   "change_pct": 0.0
+  },
+  "SOPL": {
+   "close": 510.5,
+   "change_pct": 0.04
+  },
+  "SPC": {
+   "close": 430.1,
+   "change_pct": -0.26
+  },
+  "SPDL": {
+   "close": 344.0,
+   "change_pct": -0.86
+  },
+  "SPHL": {
+   "close": 429.0,
+   "change_pct": -0.23
+  },
+  "SPIL": {
+   "close": 572.1,
+   "change_pct": 0.0
+  },
+  "SPL": {
+   "close": 518.0,
+   "change_pct": -0.19
+  },
+  "SRLI": {
+   "close": 371.0,
+   "change_pct": 0.13
+  },
+  "SSHL": {
+   "close": 197.9,
+   "change_pct": -0.55
+  },
+  "STC": {
+   "close": 5834.0,
+   "change_pct": 0.26
+  },
+  "SWASTIK": {
+   "close": 1340.0,
+   "change_pct": -1.11
+  },
+  "SWBBL": {
+   "close": 686.9,
+   "change_pct": -0.01
+  },
+  "SWMF": {
+   "close": 599.0,
+   "change_pct": -0.5
+  },
+  "SYPNL": {
+   "close": 1042.6,
+   "change_pct": -1.46
+  },
+  "TAMOR": {
+   "close": 589.9,
+   "change_pct": -0.52
+  },
+  "TPC": {
+   "close": 372.7,
+   "change_pct": 0.05
+  },
+  "TPKHL": {
+   "close": 407.1,
+   "change_pct": 1.14
+  },
+  "TRH": {
+   "close": 850.0,
+   "change_pct": -0.35
+  },
+  "TSHL": {
+   "close": 327.0,
+   "change_pct": 0.0
+  },
+  "TTL": {
+   "close": 511.0,
+   "change_pct": -0.97
+  },
+  "TVCL": {
+   "close": 255.0,
+   "change_pct": 1.76
+  },
+  "UAIL": {
+   "close": 359.0,
+   "change_pct": -0.55
+  },
+  "UHEWA": {
+   "close": 594.0,
+   "change_pct": 0.34
+  },
+  "ULBSL": {
+   "close": 2694.7,
+   "change_pct": 1.84
+  },
+  "ULHC": {
+   "close": 314.0,
+   "change_pct": -0.85
+  },
+  "UMHL": {
+   "close": 504.9,
+   "change_pct": -0.22
+  },
+  "UMRH": {
+   "close": 476.0,
+   "change_pct": -0.44
+  },
+  "UNHPL": {
+   "close": 385.0,
+   "change_pct": 1.32
+  },
+  "UNL": {
+   "close": 47501.0,
+   "change_pct": 0.0
+  },
+  "UNLB": {
+   "close": 1140.0,
+   "change_pct": -1.63
+  },
+  "UPCL": {
+   "close": 330.6,
+   "change_pct": 1.13
+  },
+  "UPPER": {
+   "close": 187.1,
+   "change_pct": -0.48
+  },
+  "USHEC": {
+   "close": 536.0,
+   "change_pct": 0.21
+  },
+  "USHL": {
+   "close": 482.8,
+   "change_pct": -0.33
+  },
+  "USLB": {
+   "close": 831.0,
+   "change_pct": -2.57
+  },
+  "VLBS": {
+   "close": 585.4,
+   "change_pct": -0.44
+  },
+  "VLUCL": {
+   "close": 300.0,
+   "change_pct": -2.85
+  },
   "YMHL": {
-   "close": 407.4,
-   "change_pct": -0.88
+   "close": 414.0,
+   "change_pct": -0.22
   }
  },
  "news": {}
