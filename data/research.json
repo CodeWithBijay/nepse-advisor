@@ -27,12 +27,12 @@
   }
  },
  "holdout": {
-  "n": 89,
-  "excess": -0.37,
-  "t": -1.53,
-  "ic": 0.013,
-  "ic_t": 0.65,
-  "hit": 0.45
+  "n": 90,
+  "excess": -0.36,
+  "t": -1.52,
+  "ic": 0.012,
+  "ic_t": 0.6,
+  "hit": 0.46
  },
  "verdict": "no reliable edge",
  "holdout_start": "2023-01-01"
