@@ -3,6 +3,20 @@
 Personal NEPSE helper for one family. Suggestions only. It never trades and never
 stores or asks for TMS, MeroShare or broker logins. This repo is **public** and holds code and public market results only. Your family ledger files (data/ledger.json, data/config.json, data/paper.json) are git-ignored and must never be committed. Not financial advice.
 
+## At a glance
+| | |
+|---|---|
+| **What it does** | Scores NEPSE stocks each trading day and tracks one family's portfolio |
+| **Built with** | Python, pandas, NumPy, GitHub Actions |
+| **Test result** | **No reliable edge** on the 2023-onward holdout period. Treat the scores as information, not signals. |
+
+```mermaid
+flowchart LR
+    A[Public price history] --> B[Daily GitHub Actions job] --> C[data/today.json] --> D[Local family app]
+```
+
+Price history comes from [Aabishkar2/nepse-data](https://github.com/Aabishkar2/nepse-data).
+
 ## What is here
 - `src/data.py` loads the free price history and builds a bonus/right-adjusted price series from the exchange's own daily % change.
 - `src/features.py` the five price/volume factors and the 1-10 rules score.
